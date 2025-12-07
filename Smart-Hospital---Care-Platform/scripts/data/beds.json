@@ -1,0 +1,2937 @@
+[
+  {
+    "id": "bed1",
+    "bedNumber": "GEN-100",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 3,
+    "isOccupied": false
+  },
+  {
+    "id": "bed2",
+    "bedNumber": "ICU-02",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 2,
+    "isOccupied": true,
+    "patientId": "p1033",
+    "patientName": "Samar Reddy",
+    "admissionDate": "2025-11-10",
+    "expectedDischarge": "2025-12-01",
+    "assignedDoctor": "Dr. Rohit Menon"
+  },
+  {
+    "id": "bed3",
+    "bedNumber": "ICU-03",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 0,
+    "isOccupied": true,
+    "patientId": "p1083",
+    "patientName": "Isha Gupta",
+    "admissionDate": "2025-11-03",
+    "expectedDischarge": "2025-11-24",
+    "assignedDoctor": "Dr. Rohit Menon"
+  },
+  {
+    "id": "bed4",
+    "bedNumber": "ICU-04",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 0,
+    "isOccupied": true,
+    "patientId": "p1084",
+    "patientName": "Rahul Iyer",
+    "admissionDate": "2025-11-18",
+    "expectedDischarge": "2025-11-25",
+    "assignedDoctor": "Dr. Ananya Malhotra"
+  },
+  {
+    "id": "bed5",
+    "bedNumber": "B-5",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 1,
+    "isOccupied": false
+  },
+  {
+    "id": "bed6",
+    "bedNumber": "B-6",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 4,
+    "isOccupied": true,
+    "patientId": "p1095",
+    "patientName": "Kavya Mehta",
+    "admissionDate": "2025-11-18",
+    "expectedDischarge": "2025-11-28",
+    "assignedDoctor": "Dr. Rahul Reddy"
+  },
+  {
+    "id": "bed7",
+    "bedNumber": "B-7",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 4,
+    "isOccupied": true,
+    "patientId": "p1118",
+    "patientName": "Arjun Kapoor",
+    "admissionDate": "2025-11-05",
+    "expectedDischarge": "2025-11-24",
+    "assignedDoctor": "Dr. Rohit Menon"
+  },
+  {
+    "id": "bed8",
+    "bedNumber": "B-8",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 1,
+    "isOccupied": false
+  },
+  {
+    "id": "bed9",
+    "bedNumber": "B-9",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 4,
+    "isOccupied": false
+  },
+  {
+    "id": "bed10",
+    "bedNumber": "B-10",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 1,
+    "isOccupied": true,
+    "patientId": "p1052",
+    "patientName": "Manish Verma",
+    "admissionDate": "2025-11-03",
+    "expectedDischarge": "2025-12-03",
+    "assignedDoctor": "Dr. Ankit Banerjee"
+  },
+  {
+    "id": "bed11",
+    "bedNumber": "B-11",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 1,
+    "isOccupied": false
+  },
+  {
+    "id": "bed12",
+    "bedNumber": "ICU-12",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 0,
+    "isOccupied": false
+  },
+  {
+    "id": "bed13",
+    "bedNumber": "ICU-13",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 2,
+    "isOccupied": false
+  },
+  {
+    "id": "bed14",
+    "bedNumber": "ICU-14",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 2,
+    "isOccupied": true,
+    "patientId": "p1063",
+    "patientName": "Vivaan Nair",
+    "admissionDate": "2025-11-18",
+    "expectedDischarge": "2025-12-03",
+    "assignedDoctor": "Dr. Nisha Sharma"
+  },
+  {
+    "id": "bed15",
+    "bedNumber": "B-15",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 4,
+    "isOccupied": true,
+    "patientId": "p1104",
+    "patientName": "Rohan Kaur",
+    "admissionDate": "2025-11-15",
+    "expectedDischarge": "2025-11-27",
+    "assignedDoctor": "Dr. Nisha Sharma"
+  },
+  {
+    "id": "bed16",
+    "bedNumber": "ICU-16",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 3,
+    "isOccupied": false
+  },
+  {
+    "id": "bed17",
+    "bedNumber": "B-17",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 2,
+    "isOccupied": true,
+    "patientId": "p1123",
+    "patientName": "Manish Patel",
+    "admissionDate": "2025-11-15",
+    "expectedDischarge": "2025-11-24",
+    "assignedDoctor": "Dr. Kavya Malhotra"
+  },
+  {
+    "id": "bed18",
+    "bedNumber": "ICU-18",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 2,
+    "isOccupied": true,
+    "patientId": "p1124",
+    "patientName": "Pooja Krishnan",
+    "admissionDate": "2025-11-05",
+    "assignedDoctor": "Dr. Rohan Mehta"
+  },
+  {
+    "id": "bed19",
+    "bedNumber": "B-19",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 1,
+    "isOccupied": true,
+    "patientId": "p1057",
+    "patientName": "Priya Ghosh",
+    "admissionDate": "2025-11-13",
+    "assignedDoctor": "Dr. Amit Chopra"
+  },
+  {
+    "id": "bed20",
+    "bedNumber": "B-20",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 1,
+    "isOccupied": false
+  },
+  {
+    "id": "bed21",
+    "bedNumber": "GEN-120",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 3,
+    "isOccupied": false
+  },
+  {
+    "id": "bed22",
+    "bedNumber": "ICU-22",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 1,
+    "isOccupied": false
+  },
+  {
+    "id": "bed23",
+    "bedNumber": "GEN-122",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 2,
+    "isOccupied": false
+  },
+  {
+    "id": "bed24",
+    "bedNumber": "B-24",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 3,
+    "isOccupied": true,
+    "patientId": "p1147",
+    "patientName": "Riya Verma",
+    "admissionDate": "2025-11-11",
+    "expectedDischarge": "2025-11-26",
+    "assignedDoctor": "Dr. Rohan Mehta"
+  },
+  {
+    "id": "bed25",
+    "bedNumber": "GEN-124",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 2,
+    "isOccupied": true,
+    "patientId": "p1077",
+    "patientName": "Arjun Patel",
+    "admissionDate": "2025-11-16",
+    "assignedDoctor": "Dr. Kavya Malhotra"
+  },
+  {
+    "id": "bed26",
+    "bedNumber": "B-26",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 4,
+    "isOccupied": true,
+    "patientId": "p1105",
+    "patientName": "Nisha Verma",
+    "admissionDate": "2025-11-11",
+    "expectedDischarge": "2025-11-28",
+    "assignedDoctor": "Dr. Ananya Gupta"
+  },
+  {
+    "id": "bed27",
+    "bedNumber": "GEN-126",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 2,
+    "isOccupied": true,
+    "patientId": "p1056",
+    "patientName": "Sneha Reddy",
+    "admissionDate": "2025-11-10",
+    "expectedDischarge": "2025-12-03",
+    "assignedDoctor": "Dr. Amit Chopra"
+  },
+  {
+    "id": "bed28",
+    "bedNumber": "ICU-28",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 2,
+    "isOccupied": false
+  },
+  {
+    "id": "bed29",
+    "bedNumber": "GEN-128",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 1,
+    "isOccupied": true,
+    "patientId": "p1144",
+    "patientName": "Aditya Mehta",
+    "admissionDate": "2025-11-03",
+    "assignedDoctor": "Dr. Ananya Gupta"
+  },
+  {
+    "id": "bed30",
+    "bedNumber": "B-30",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 3,
+    "isOccupied": false
+  },
+  {
+    "id": "bed31",
+    "bedNumber": "GEN-130",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 3,
+    "isOccupied": true,
+    "patientId": "p1083",
+    "patientName": "Vivaan Ghosh",
+    "admissionDate": "2025-11-15",
+    "expectedDischarge": "2025-11-27",
+    "assignedDoctor": "Dr. Ankit Banerjee"
+  },
+  {
+    "id": "bed32",
+    "bedNumber": "GEN-131",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 2,
+    "isOccupied": true,
+    "patientId": "p1106",
+    "patientName": "Arjun Kaur",
+    "admissionDate": "2025-11-11",
+    "assignedDoctor": "Dr. Rohan Mehta"
+  },
+  {
+    "id": "bed33",
+    "bedNumber": "GEN-132",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 0,
+    "isOccupied": true,
+    "patientId": "p1125",
+    "patientName": "Diya Chopra",
+    "admissionDate": "2025-11-14",
+    "expectedDischarge": "2025-11-27",
+    "assignedDoctor": "Dr. Nisha Sharma"
+  },
+  {
+    "id": "bed34",
+    "bedNumber": "GEN-133",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 0,
+    "isOccupied": false
+  },
+  {
+    "id": "bed35",
+    "bedNumber": "GEN-134",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 2,
+    "isOccupied": true,
+    "patientId": "p1150",
+    "patientName": "Rohit Menon",
+    "admissionDate": "2025-11-04",
+    "expectedDischarge": "2025-11-27",
+    "assignedDoctor": "Dr. Isha Singh"
+  },
+  {
+    "id": "bed36",
+    "bedNumber": "B-36",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 1,
+    "isOccupied": false
+  },
+  {
+    "id": "bed37",
+    "bedNumber": "GEN-136",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 4,
+    "isOccupied": false
+  },
+  {
+    "id": "bed38",
+    "bedNumber": "GEN-137",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 0,
+    "isOccupied": false
+  },
+  {
+    "id": "bed39",
+    "bedNumber": "GEN-138",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 4,
+    "isOccupied": false
+  },
+  {
+    "id": "bed40",
+    "bedNumber": "B-40",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 1,
+    "isOccupied": false
+  },
+  {
+    "id": "bed41",
+    "bedNumber": "B-41",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 0,
+    "isOccupied": false
+  },
+  {
+    "id": "bed42",
+    "bedNumber": "B-42",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 2,
+    "isOccupied": false
+  },
+  {
+    "id": "bed43",
+    "bedNumber": "ICU-43",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 3,
+    "isOccupied": false
+  },
+  {
+    "id": "bed44",
+    "bedNumber": "GEN-143",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 4,
+    "isOccupied": false
+  },
+  {
+    "id": "bed45",
+    "bedNumber": "ICU-45",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 3,
+    "isOccupied": false
+  },
+  {
+    "id": "bed46",
+    "bedNumber": "GEN-145",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 1,
+    "isOccupied": false
+  },
+  {
+    "id": "bed47",
+    "bedNumber": "GEN-146",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 2,
+    "isOccupied": false
+  },
+  {
+    "id": "bed48",
+    "bedNumber": "GEN-147",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 1,
+    "isOccupied": false
+  },
+  {
+    "id": "bed49",
+    "bedNumber": "ICU-49",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 1,
+    "isOccupied": false
+  },
+  {
+    "id": "bed50",
+    "bedNumber": "ICU-50",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 2,
+    "isOccupied": false
+  },
+  {
+    "id": "bed51",
+    "bedNumber": "B-51",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 0,
+    "isOccupied": true,
+    "patientId": "p1145",
+    "patientName": "Pooja Krishnan",
+    "admissionDate": "2025-11-07",
+    "expectedDischarge": "2025-11-30",
+    "assignedDoctor": "Dr. Kabir Patel"
+  },
+  {
+    "id": "bed52",
+    "bedNumber": "B-52",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 0,
+    "isOccupied": true,
+    "patientId": "p1114",
+    "patientName": "Manish Patel",
+    "admissionDate": "2025-11-04",
+    "assignedDoctor": "Dr. Amit Chopra"
+  },
+  {
+    "id": "bed53",
+    "bedNumber": "B-53",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 3,
+    "isOccupied": false
+  },
+  {
+    "id": "bed54",
+    "bedNumber": "GEN-153",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 4,
+    "isOccupied": true,
+    "patientId": "p1094",
+    "patientName": "Kavya Kapoor",
+    "admissionDate": "2025-11-13",
+    "assignedDoctor": "Dr. Aadhya Verma"
+  },
+  {
+    "id": "bed55",
+    "bedNumber": "B-55",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 0,
+    "isOccupied": false
+  },
+  {
+    "id": "bed56",
+    "bedNumber": "GEN-155",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 1,
+    "isOccupied": false
+  },
+  {
+    "id": "bed57",
+    "bedNumber": "ICU-57",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 0,
+    "isOccupied": false
+  },
+  {
+    "id": "bed58",
+    "bedNumber": "B-58",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 2,
+    "isOccupied": false
+  },
+  {
+    "id": "bed59",
+    "bedNumber": "ICU-59",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 0,
+    "isOccupied": true,
+    "patientId": "p1113",
+    "patientName": "Aadhya Kaur",
+    "admissionDate": "2025-11-10",
+    "assignedDoctor": "Dr. Aadhya Menon"
+  },
+  {
+    "id": "bed60",
+    "bedNumber": "GEN-159",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 1,
+    "isOccupied": true,
+    "patientId": "p1150",
+    "patientName": "Ananya Malhotra",
+    "admissionDate": "2025-11-22",
+    "expectedDischarge": "2025-11-30",
+    "assignedDoctor": "Dr. Isha Sharma"
+  },
+  {
+    "id": "bed61",
+    "bedNumber": "B-61",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 4,
+    "isOccupied": true,
+    "patientId": "p1128",
+    "patientName": "Rahul Desai",
+    "admissionDate": "2025-11-08",
+    "expectedDischarge": "2025-11-27",
+    "assignedDoctor": "Dr. Rohan Mehta"
+  },
+  {
+    "id": "bed62",
+    "bedNumber": "ICU-62",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 3,
+    "isOccupied": true,
+    "patientId": "p1116",
+    "patientName": "Ankit Desai",
+    "admissionDate": "2025-11-11",
+    "expectedDischarge": "2025-11-24",
+    "assignedDoctor": "Dr. Rohit Menon"
+  },
+  {
+    "id": "bed63",
+    "bedNumber": "B-63",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 3,
+    "isOccupied": true,
+    "patientId": "p1129",
+    "patientName": "Rahul Iyer",
+    "admissionDate": "2025-11-06",
+    "expectedDischarge": "2025-11-24",
+    "assignedDoctor": "Dr. Aadhya Verma"
+  },
+  {
+    "id": "bed64",
+    "bedNumber": "B-64",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 1,
+    "isOccupied": false
+  },
+  {
+    "id": "bed65",
+    "bedNumber": "B-65",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 1,
+    "isOccupied": false
+  },
+  {
+    "id": "bed66",
+    "bedNumber": "B-66",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 3,
+    "isOccupied": false
+  },
+  {
+    "id": "bed67",
+    "bedNumber": "B-67",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 0,
+    "isOccupied": true,
+    "patientId": "p1083",
+    "patientName": "Rohan Kaur",
+    "admissionDate": "2025-11-11",
+    "expectedDischarge": "2025-12-03",
+    "assignedDoctor": "Dr. Aadhya Verma"
+  },
+  {
+    "id": "bed68",
+    "bedNumber": "B-68",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 3,
+    "isOccupied": true,
+    "patientId": "p1092",
+    "patientName": "Aarav Nair",
+    "admissionDate": "2025-11-11",
+    "assignedDoctor": "Dr. Isha Sharma"
+  },
+  {
+    "id": "bed69",
+    "bedNumber": "B-69",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 4,
+    "isOccupied": true,
+    "patientId": "p1147",
+    "patientName": "Rohan Kaur",
+    "admissionDate": "2025-11-14",
+    "expectedDischarge": "2025-11-30",
+    "assignedDoctor": "Dr. Kavya Patel"
+  },
+  {
+    "id": "bed70",
+    "bedNumber": "ICU-70",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 0,
+    "isOccupied": false
+  },
+  {
+    "id": "bed71",
+    "bedNumber": "ICU-71",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 0,
+    "isOccupied": false
+  },
+  {
+    "id": "bed72",
+    "bedNumber": "B-72",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 2,
+    "isOccupied": false
+  },
+  {
+    "id": "bed73",
+    "bedNumber": "ICU-73",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 0,
+    "isOccupied": true,
+    "patientId": "p1060",
+    "patientName": "Rahul Joshi",
+    "admissionDate": "2025-11-19",
+    "assignedDoctor": "Dr. Kavya Chopra"
+  },
+  {
+    "id": "bed74",
+    "bedNumber": "GEN-173",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 4,
+    "isOccupied": true,
+    "patientId": "p1127",
+    "patientName": "Vivaan Kapoor",
+    "admissionDate": "2025-11-04",
+    "assignedDoctor": "Dr. Aadhya Verma"
+  },
+  {
+    "id": "bed75",
+    "bedNumber": "ICU-75",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 3,
+    "isOccupied": false
+  },
+  {
+    "id": "bed76",
+    "bedNumber": "B-76",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 2,
+    "isOccupied": false
+  },
+  {
+    "id": "bed77",
+    "bedNumber": "B-77",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 2,
+    "isOccupied": false
+  },
+  {
+    "id": "bed78",
+    "bedNumber": "B-78",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 1,
+    "isOccupied": false
+  },
+  {
+    "id": "bed79",
+    "bedNumber": "GEN-178",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 4,
+    "isOccupied": false
+  },
+  {
+    "id": "bed80",
+    "bedNumber": "ICU-80",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 1,
+    "isOccupied": true,
+    "patientId": "p1135",
+    "patientName": "Aditya Kapoor",
+    "admissionDate": "2025-11-04",
+    "expectedDischarge": "2025-11-30",
+    "assignedDoctor": "Dr. Isha Sharma"
+  },
+  {
+    "id": "bed81",
+    "bedNumber": "B-81",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 1,
+    "isOccupied": false
+  },
+  {
+    "id": "bed82",
+    "bedNumber": "GEN-181",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 1,
+    "isOccupied": false
+  },
+  {
+    "id": "bed83",
+    "bedNumber": "B-83",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 0,
+    "isOccupied": false
+  },
+  {
+    "id": "bed84",
+    "bedNumber": "GEN-183",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 1,
+    "isOccupied": true,
+    "patientId": "p1042",
+    "patientName": "Rohan Kaur",
+    "admissionDate": "2025-11-11",
+    "expectedDischarge": "2025-11-24",
+    "assignedDoctor": "Dr. Nisha Sharma"
+  },
+  {
+    "id": "bed85",
+    "bedNumber": "B-85",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 3,
+    "isOccupied": false
+  },
+  {
+    "id": "bed86",
+    "bedNumber": "GEN-185",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 1,
+    "isOccupied": true,
+    "patientId": "p1114",
+    "patientName": "Aditya Iyer",
+    "admissionDate": "2025-11-07",
+    "expectedDischarge": "2025-11-26",
+    "assignedDoctor": "Dr. Aadhya Verma"
+  },
+  {
+    "id": "bed87",
+    "bedNumber": "B-87",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 0,
+    "isOccupied": false
+  },
+  {
+    "id": "bed88",
+    "bedNumber": "B-88",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 4,
+    "isOccupied": true,
+    "patientId": "p1091",
+    "patientName": "Arjun Malhotra",
+    "admissionDate": "2025-11-03",
+    "expectedDischarge": "2025-11-28",
+    "assignedDoctor": "Dr. Kavya Malhotra"
+  },
+  {
+    "id": "bed89",
+    "bedNumber": "ICU-89",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 0,
+    "isOccupied": false
+  },
+  {
+    "id": "bed90",
+    "bedNumber": "B-90",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 0,
+    "isOccupied": false
+  },
+  {
+    "id": "bed91",
+    "bedNumber": "GEN-190",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 4,
+    "isOccupied": false
+  },
+  {
+    "id": "bed92",
+    "bedNumber": "B-92",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 1,
+    "isOccupied": true,
+    "patientId": "p1107",
+    "patientName": "Ankit Krishnan",
+    "admissionDate": "2025-11-18",
+    "expectedDischarge": "2025-11-27",
+    "assignedDoctor": "Dr. Kavya Malhotra"
+  },
+  {
+    "id": "bed93",
+    "bedNumber": "GEN-192",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 4,
+    "isOccupied": true,
+    "patientId": "p1035",
+    "patientName": "Samar Bose",
+    "admissionDate": "2025-11-09",
+    "expectedDischarge": "2025-11-30",
+    "assignedDoctor": "Dr. Rohan Nair"
+  },
+  {
+    "id": "bed94",
+    "bedNumber": "B-94",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 2,
+    "isOccupied": false
+  },
+  {
+    "id": "bed95",
+    "bedNumber": "B-95",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 1,
+    "isOccupied": true,
+    "patientId": "p1046",
+    "patientName": "Aditya Chopra",
+    "admissionDate": "2025-11-11",
+    "assignedDoctor": "Dr. Ananya Malhotra"
+  },
+  {
+    "id": "bed96",
+    "bedNumber": "B-96",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 1,
+    "isOccupied": false
+  },
+  {
+    "id": "bed97",
+    "bedNumber": "B-97",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 2,
+    "isOccupied": true,
+    "patientId": "p1092",
+    "patientName": "Ankit Desai",
+    "admissionDate": "2025-11-03",
+    "assignedDoctor": "Dr. Aadhya Verma"
+  },
+  {
+    "id": "bed98",
+    "bedNumber": "ICU-98",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 3,
+    "isOccupied": false
+  },
+  {
+    "id": "bed99",
+    "bedNumber": "GEN-198",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 4,
+    "isOccupied": true,
+    "patientId": "p1068",
+    "patientName": "Pooja Krishnan",
+    "admissionDate": "2025-11-08",
+    "expectedDischarge": "2025-12-01",
+    "assignedDoctor": "Dr. Aadhya Verma"
+  },
+  {
+    "id": "bed100",
+    "bedNumber": "B-100",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 1,
+    "isOccupied": false
+  },
+  {
+    "id": "bed101",
+    "bedNumber": "B-101",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 0,
+    "isOccupied": false
+  },
+  {
+    "id": "bed102",
+    "bedNumber": "GEN-201",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 3,
+    "isOccupied": false
+  },
+  {
+    "id": "bed103",
+    "bedNumber": "GEN-202",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 2,
+    "isOccupied": true,
+    "patientId": "p1149",
+    "patientName": "Nisha Verma",
+    "admissionDate": "2025-11-10",
+    "assignedDoctor": "Dr. Kavya Chopra"
+  },
+  {
+    "id": "bed104",
+    "bedNumber": "ICU-104",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 2,
+    "isOccupied": false
+  },
+  {
+    "id": "bed105",
+    "bedNumber": "B-105",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 4,
+    "isOccupied": false
+  },
+  {
+    "id": "bed106",
+    "bedNumber": "B-106",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 3,
+    "isOccupied": true,
+    "patientId": "p1063",
+    "patientName": "Manish Kaur",
+    "admissionDate": "2025-11-13",
+    "assignedDoctor": "Dr. Ankit Banerjee"
+  },
+  {
+    "id": "bed107",
+    "bedNumber": "B-107",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 1,
+    "isOccupied": false
+  },
+  {
+    "id": "bed108",
+    "bedNumber": "B-108",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 2,
+    "isOccupied": true,
+    "patientId": "p1140",
+    "patientName": "Samar Reddy",
+    "admissionDate": "2025-11-12",
+    "assignedDoctor": "Dr. Kavya Malhotra"
+  },
+  {
+    "id": "bed109",
+    "bedNumber": "ICU-109",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 4,
+    "isOccupied": true,
+    "patientId": "p1108",
+    "patientName": "Arjun Ghosh",
+    "admissionDate": "2025-11-08",
+    "assignedDoctor": "Dr. Rahul Krishnan"
+  },
+  {
+    "id": "bed110",
+    "bedNumber": "GEN-209",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 0,
+    "isOccupied": false
+  },
+  {
+    "id": "bed111",
+    "bedNumber": "ICU-111",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 1,
+    "isOccupied": false
+  },
+  {
+    "id": "bed112",
+    "bedNumber": "B-112",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 4,
+    "isOccupied": false
+  },
+  {
+    "id": "bed113",
+    "bedNumber": "B-113",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 1,
+    "isOccupied": false
+  },
+  {
+    "id": "bed114",
+    "bedNumber": "B-114",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 3,
+    "isOccupied": false
+  },
+  {
+    "id": "bed115",
+    "bedNumber": "B-115",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 4,
+    "isOccupied": false
+  },
+  {
+    "id": "bed116",
+    "bedNumber": "ICU-116",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 3,
+    "isOccupied": false
+  },
+  {
+    "id": "bed117",
+    "bedNumber": "B-117",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 3,
+    "isOccupied": false
+  },
+  {
+    "id": "bed118",
+    "bedNumber": "B-118",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 4,
+    "isOccupied": true,
+    "patientId": "p1087",
+    "patientName": "Ananya Bose",
+    "admissionDate": "2025-11-08",
+    "expectedDischarge": "2025-12-03",
+    "assignedDoctor": "Dr. Kabir Patel"
+  },
+  {
+    "id": "bed119",
+    "bedNumber": "B-119",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 2,
+    "isOccupied": false
+  },
+  {
+    "id": "bed120",
+    "bedNumber": "B-120",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 2,
+    "isOccupied": false
+  },
+  {
+    "id": "bed121",
+    "bedNumber": "B-121",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 4,
+    "isOccupied": true,
+    "patientId": "p1076",
+    "patientName": "Aarav Bose",
+    "admissionDate": "2025-11-19",
+    "assignedDoctor": "Dr. Rohit Menon"
+  },
+  {
+    "id": "bed122",
+    "bedNumber": "ICU-122",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 2,
+    "isOccupied": true,
+    "patientId": "p1135",
+    "patientName": "Meera Reddy",
+    "admissionDate": "2025-11-17",
+    "assignedDoctor": "Dr. Aadhya Verma"
+  },
+  {
+    "id": "bed123",
+    "bedNumber": "B-123",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 2,
+    "isOccupied": false
+  },
+  {
+    "id": "bed124",
+    "bedNumber": "B-124",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 0,
+    "isOccupied": false
+  },
+  {
+    "id": "bed125",
+    "bedNumber": "ICU-125",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 3,
+    "isOccupied": true,
+    "patientId": "p1147",
+    "patientName": "Priya Malhotra",
+    "admissionDate": "2025-11-04",
+    "expectedDischarge": "2025-11-27",
+    "assignedDoctor": "Dr. Rohan Mehta"
+  },
+  {
+    "id": "bed126",
+    "bedNumber": "B-126",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 3,
+    "isOccupied": false
+  },
+  {
+    "id": "bed127",
+    "bedNumber": "B-127",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 2,
+    "isOccupied": false
+  },
+  {
+    "id": "bed128",
+    "bedNumber": "GEN-227",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 3,
+    "isOccupied": true,
+    "patientId": "p1079",
+    "patientName": "Arnav Nair",
+    "admissionDate": "2025-11-04",
+    "expectedDischarge": "2025-11-25",
+    "assignedDoctor": "Dr. Kavya Malhotra"
+  },
+  {
+    "id": "bed129",
+    "bedNumber": "ICU-129",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 2,
+    "isOccupied": false
+  },
+  {
+    "id": "bed130",
+    "bedNumber": "B-130",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 0,
+    "isOccupied": true,
+    "patientId": "p1131",
+    "patientName": "Sunita Bose",
+    "admissionDate": "2025-11-03",
+    "expectedDischarge": "2025-11-27",
+    "assignedDoctor": "Dr. Kavya Patel"
+  },
+  {
+    "id": "bed131",
+    "bedNumber": "GEN-230",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 4,
+    "isOccupied": true,
+    "patientId": "p1122",
+    "patientName": "Samar Reddy",
+    "admissionDate": "2025-11-11",
+    "assignedDoctor": "Dr. Nisha Sharma"
+  },
+  {
+    "id": "bed132",
+    "bedNumber": "B-132",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 0,
+    "isOccupied": false
+  },
+  {
+    "id": "bed133",
+    "bedNumber": "B-133",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 0,
+    "isOccupied": true,
+    "patientId": "p1092",
+    "patientName": "Ankit Bose",
+    "admissionDate": "2025-11-20",
+    "assignedDoctor": "Dr. Ankit Banerjee"
+  },
+  {
+    "id": "bed134",
+    "bedNumber": "ICU-134",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 3,
+    "isOccupied": false
+  },
+  {
+    "id": "bed135",
+    "bedNumber": "B-135",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 1,
+    "isOccupied": false
+  },
+  {
+    "id": "bed136",
+    "bedNumber": "B-136",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 4,
+    "isOccupied": true,
+    "patientId": "p1070",
+    "patientName": "Pooja Chopra",
+    "admissionDate": "2025-11-03",
+    "expectedDischarge": "2025-12-02",
+    "assignedDoctor": "Dr. Rahul Reddy"
+  },
+  {
+    "id": "bed137",
+    "bedNumber": "ICU-137",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 1,
+    "isOccupied": true,
+    "patientId": "p1052",
+    "patientName": "Arjun Patel",
+    "admissionDate": "2025-11-08",
+    "assignedDoctor": "Dr. Rohan Mehta"
+  },
+  {
+    "id": "bed138",
+    "bedNumber": "ICU-138",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 2,
+    "isOccupied": true,
+    "patientId": "p1072",
+    "patientName": "Rahul Joshi",
+    "admissionDate": "2025-11-20",
+    "assignedDoctor": "Dr. Isha Singh"
+  },
+  {
+    "id": "bed139",
+    "bedNumber": "GEN-238",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 0,
+    "isOccupied": true,
+    "patientId": "p1078",
+    "patientName": "Amit Bose",
+    "admissionDate": "2025-11-21",
+    "assignedDoctor": "Dr. Rahul Reddy"
+  },
+  {
+    "id": "bed140",
+    "bedNumber": "B-140",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 1,
+    "isOccupied": true,
+    "patientId": "p1048",
+    "patientName": "Rohit Ghosh",
+    "admissionDate": "2025-11-05",
+    "assignedDoctor": "Dr. Amit Chopra"
+  },
+  {
+    "id": "bed141",
+    "bedNumber": "GEN-240",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 0,
+    "isOccupied": true,
+    "patientId": "p1123",
+    "patientName": "Aditya Iyer",
+    "admissionDate": "2025-11-18",
+    "expectedDischarge": "2025-11-28",
+    "assignedDoctor": "Dr. Rohan Mehta"
+  },
+  {
+    "id": "bed142",
+    "bedNumber": "B-142",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 3,
+    "isOccupied": false
+  },
+  {
+    "id": "bed143",
+    "bedNumber": "ICU-143",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 3,
+    "isOccupied": true,
+    "patientId": "p1111",
+    "patientName": "Pooja Krishnan",
+    "admissionDate": "2025-11-16",
+    "expectedDischarge": "2025-11-29",
+    "assignedDoctor": "Dr. Rohan Nair"
+  },
+  {
+    "id": "bed144",
+    "bedNumber": "B-144",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 0,
+    "isOccupied": false
+  },
+  {
+    "id": "bed145",
+    "bedNumber": "ICU-145",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 1,
+    "isOccupied": false
+  },
+  {
+    "id": "bed146",
+    "bedNumber": "GEN-245",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 1,
+    "isOccupied": false
+  },
+  {
+    "id": "bed147",
+    "bedNumber": "B-147",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 4,
+    "isOccupied": true,
+    "patientId": "p1093",
+    "patientName": "Neha Malhotra",
+    "admissionDate": "2025-11-08",
+    "assignedDoctor": "Dr. Rohan Nair"
+  },
+  {
+    "id": "bed148",
+    "bedNumber": "GEN-247",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 4,
+    "isOccupied": true,
+    "patientId": "p1088",
+    "patientName": "Rahul Desai",
+    "admissionDate": "2025-11-14",
+    "assignedDoctor": "Dr. Aadhya Menon"
+  },
+  {
+    "id": "bed149",
+    "bedNumber": "ICU-149",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 3,
+    "isOccupied": false
+  },
+  {
+    "id": "bed150",
+    "bedNumber": "ICU-150",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 2,
+    "isOccupied": false
+  },
+  {
+    "id": "bed151",
+    "bedNumber": "GEN-250",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 4,
+    "isOccupied": true,
+    "patientId": "p1126",
+    "patientName": "Arjun Krishnan",
+    "admissionDate": "2025-11-10",
+    "assignedDoctor": "Dr. Aadhya Menon"
+  },
+  {
+    "id": "bed152",
+    "bedNumber": "B-152",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 1,
+    "isOccupied": false
+  },
+  {
+    "id": "bed153",
+    "bedNumber": "B-153",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 2,
+    "isOccupied": false
+  },
+  {
+    "id": "bed154",
+    "bedNumber": "ICU-154",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 1,
+    "isOccupied": true,
+    "patientId": "p1114",
+    "patientName": "Vivaan Kapoor",
+    "admissionDate": "2025-11-06",
+    "expectedDischarge": "2025-12-03",
+    "assignedDoctor": "Dr. Ananya Gupta"
+  },
+  {
+    "id": "bed155",
+    "bedNumber": "GEN-254",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 1,
+    "isOccupied": false
+  },
+  {
+    "id": "bed156",
+    "bedNumber": "B-156",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 3,
+    "isOccupied": false
+  },
+  {
+    "id": "bed157",
+    "bedNumber": "GEN-256",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 3,
+    "isOccupied": false
+  },
+  {
+    "id": "bed158",
+    "bedNumber": "B-158",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 2,
+    "isOccupied": false
+  },
+  {
+    "id": "bed159",
+    "bedNumber": "B-159",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 3,
+    "isOccupied": true,
+    "patientId": "p1075",
+    "patientName": "Kabir Kaur",
+    "admissionDate": "2025-11-17",
+    "expectedDischarge": "2025-12-02",
+    "assignedDoctor": "Dr. Karan Krishnan"
+  },
+  {
+    "id": "bed160",
+    "bedNumber": "ICU-160",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 2,
+    "isOccupied": false
+  },
+  {
+    "id": "bed161",
+    "bedNumber": "ICU-161",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 0,
+    "isOccupied": true,
+    "patientId": "p1085",
+    "patientName": "Pooja Patel",
+    "admissionDate": "2025-11-10",
+    "assignedDoctor": "Dr. Kavya Malhotra"
+  },
+  {
+    "id": "bed162",
+    "bedNumber": "B-162",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 0,
+    "isOccupied": false
+  },
+  {
+    "id": "bed163",
+    "bedNumber": "B-163",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 3,
+    "isOccupied": false
+  },
+  {
+    "id": "bed164",
+    "bedNumber": "B-164",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 2,
+    "isOccupied": true,
+    "patientId": "p1079",
+    "patientName": "Rahul Ghosh",
+    "admissionDate": "2025-11-15",
+    "assignedDoctor": "Dr. Isha Singh"
+  },
+  {
+    "id": "bed165",
+    "bedNumber": "B-165",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 3,
+    "isOccupied": false
+  },
+  {
+    "id": "bed166",
+    "bedNumber": "B-166",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 3,
+    "isOccupied": true,
+    "patientId": "p1065",
+    "patientName": "Manish Kaur",
+    "admissionDate": "2025-11-05",
+    "assignedDoctor": "Dr. Ankit Banerjee"
+  },
+  {
+    "id": "bed167",
+    "bedNumber": "B-167",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 1,
+    "isOccupied": true,
+    "patientId": "p1133",
+    "patientName": "Dev Chopra",
+    "admissionDate": "2025-11-04",
+    "assignedDoctor": "Dr. Isha Singh"
+  },
+  {
+    "id": "bed168",
+    "bedNumber": "GEN-267",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 2,
+    "isOccupied": false
+  },
+  {
+    "id": "bed169",
+    "bedNumber": "ICU-169",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 3,
+    "isOccupied": false
+  },
+  {
+    "id": "bed170",
+    "bedNumber": "B-170",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 4,
+    "isOccupied": false
+  },
+  {
+    "id": "bed171",
+    "bedNumber": "B-171",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 4,
+    "isOccupied": false
+  },
+  {
+    "id": "bed172",
+    "bedNumber": "B-172",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 2,
+    "isOccupied": true,
+    "patientId": "p1081",
+    "patientName": "Pooja Iyer",
+    "admissionDate": "2025-11-17",
+    "expectedDischarge": "2025-12-03",
+    "assignedDoctor": "Dr. Aadhya Verma"
+  },
+  {
+    "id": "bed173",
+    "bedNumber": "B-173",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 2,
+    "isOccupied": false
+  },
+  {
+    "id": "bed174",
+    "bedNumber": "B-174",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 2,
+    "isOccupied": false
+  },
+  {
+    "id": "bed175",
+    "bedNumber": "B-175",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 1,
+    "isOccupied": true,
+    "patientId": "p1062",
+    "patientName": "Aadhya Kapoor",
+    "admissionDate": "2025-11-13",
+    "assignedDoctor": "Dr. Kavya Patel"
+  },
+  {
+    "id": "bed176",
+    "bedNumber": "ICU-176",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 0,
+    "isOccupied": true,
+    "patientId": "p1054",
+    "patientName": "Rohit Reddy",
+    "admissionDate": "2025-11-09",
+    "assignedDoctor": "Dr. Ankit Banerjee"
+  },
+  {
+    "id": "bed177",
+    "bedNumber": "B-177",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 3,
+    "isOccupied": false
+  },
+  {
+    "id": "bed178",
+    "bedNumber": "ICU-178",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 0,
+    "isOccupied": false
+  },
+  {
+    "id": "bed179",
+    "bedNumber": "GEN-278",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 0,
+    "isOccupied": true,
+    "patientId": "p1049",
+    "patientName": "Karan Desai",
+    "admissionDate": "2025-11-06",
+    "assignedDoctor": "Dr. Aadhya Menon"
+  },
+  {
+    "id": "bed180",
+    "bedNumber": "GEN-279",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 4,
+    "isOccupied": true,
+    "patientId": "p1115",
+    "patientName": "Pooja Kapoor",
+    "admissionDate": "2025-11-12",
+    "expectedDischarge": "2025-11-29",
+    "assignedDoctor": "Dr. Kavya Malhotra"
+  },
+  {
+    "id": "bed181",
+    "bedNumber": "ICU-181",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 3,
+    "isOccupied": true,
+    "patientId": "p1146",
+    "patientName": "Riya Krishnan",
+    "admissionDate": "2025-11-11",
+    "assignedDoctor": "Dr. Rohan Nair"
+  },
+  {
+    "id": "bed182",
+    "bedNumber": "ICU-182",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 0,
+    "isOccupied": false
+  },
+  {
+    "id": "bed183",
+    "bedNumber": "B-183",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 4,
+    "isOccupied": false
+  },
+  {
+    "id": "bed184",
+    "bedNumber": "GEN-283",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 3,
+    "isOccupied": true,
+    "patientId": "p1050",
+    "patientName": "Vivaan Ghosh",
+    "admissionDate": "2025-11-20",
+    "assignedDoctor": "Dr. Kavya Chopra"
+  },
+  {
+    "id": "bed185",
+    "bedNumber": "B-185",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 2,
+    "isOccupied": false
+  },
+  {
+    "id": "bed186",
+    "bedNumber": "ICU-186",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 0,
+    "isOccupied": false
+  },
+  {
+    "id": "bed187",
+    "bedNumber": "B-187",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 0,
+    "isOccupied": false
+  },
+  {
+    "id": "bed188",
+    "bedNumber": "B-188",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 1,
+    "isOccupied": false
+  },
+  {
+    "id": "bed189",
+    "bedNumber": "ICU-189",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 2,
+    "isOccupied": false
+  },
+  {
+    "id": "bed190",
+    "bedNumber": "ICU-190",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 2,
+    "isOccupied": false
+  },
+  {
+    "id": "bed191",
+    "bedNumber": "GEN-290",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 4,
+    "isOccupied": true,
+    "patientId": "p1135",
+    "patientName": "Arjun Malhotra",
+    "admissionDate": "2025-11-14",
+    "assignedDoctor": "Dr. Rohan Mehta"
+  },
+  {
+    "id": "bed192",
+    "bedNumber": "B-192",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 0,
+    "isOccupied": false
+  },
+  {
+    "id": "bed193",
+    "bedNumber": "B-193",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 3,
+    "isOccupied": false
+  },
+  {
+    "id": "bed194",
+    "bedNumber": "B-194",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 3,
+    "isOccupied": true,
+    "patientId": "p1089",
+    "patientName": "Aarav Gupta",
+    "admissionDate": "2025-11-03",
+    "expectedDischarge": "2025-11-24",
+    "assignedDoctor": "Dr. Aadhya Menon"
+  },
+  {
+    "id": "bed195",
+    "bedNumber": "GEN-294",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 2,
+    "isOccupied": false
+  },
+  {
+    "id": "bed196",
+    "bedNumber": "B-196",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 3,
+    "isOccupied": false
+  },
+  {
+    "id": "bed197",
+    "bedNumber": "B-197",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 3,
+    "isOccupied": false
+  },
+  {
+    "id": "bed198",
+    "bedNumber": "B-198",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 3,
+    "isOccupied": true,
+    "patientId": "p1074",
+    "patientName": "Diya Reddy",
+    "admissionDate": "2025-11-04",
+    "assignedDoctor": "Dr. Manish Iyer"
+  },
+  {
+    "id": "bed199",
+    "bedNumber": "B-199",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 3,
+    "isOccupied": false
+  },
+  {
+    "id": "bed200",
+    "bedNumber": "GEN-299",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 4,
+    "isOccupied": true,
+    "patientId": "p1049",
+    "patientName": "Kabir Sharma",
+    "admissionDate": "2025-11-11",
+    "expectedDischarge": "2025-12-01",
+    "assignedDoctor": "Dr. Ananya Gupta"
+  },
+  {
+    "id": "bed201",
+    "bedNumber": "B-201",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 0,
+    "isOccupied": true,
+    "patientId": "p1099",
+    "patientName": "Rahul Ghosh",
+    "admissionDate": "2025-11-07",
+    "assignedDoctor": "Dr. Kabir Patel"
+  },
+  {
+    "id": "bed202",
+    "bedNumber": "B-202",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 3,
+    "isOccupied": false
+  },
+  {
+    "id": "bed203",
+    "bedNumber": "GEN-302",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 3,
+    "isOccupied": true,
+    "patientId": "p1139",
+    "patientName": "Riya Nair",
+    "admissionDate": "2025-11-17",
+    "assignedDoctor": "Dr. Karan Krishnan"
+  },
+  {
+    "id": "bed204",
+    "bedNumber": "B-204",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 1,
+    "isOccupied": false
+  },
+  {
+    "id": "bed205",
+    "bedNumber": "B-205",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 1,
+    "isOccupied": false
+  },
+  {
+    "id": "bed206",
+    "bedNumber": "B-206",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 0,
+    "isOccupied": true,
+    "patientId": "p1076",
+    "patientName": "Arjun Ghosh",
+    "admissionDate": "2025-11-09",
+    "expectedDischarge": "2025-11-24",
+    "assignedDoctor": "Dr. Ananya Malhotra"
+  },
+  {
+    "id": "bed207",
+    "bedNumber": "B-207",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 2,
+    "isOccupied": false
+  },
+  {
+    "id": "bed208",
+    "bedNumber": "B-208",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 2,
+    "isOccupied": true,
+    "patientId": "p1101",
+    "patientName": "Amit Chopra",
+    "admissionDate": "2025-11-04",
+    "expectedDischarge": "2025-11-29",
+    "assignedDoctor": "Dr. Manish Iyer"
+  },
+  {
+    "id": "bed209",
+    "bedNumber": "B-209",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 0,
+    "isOccupied": true,
+    "patientId": "p1099",
+    "patientName": "Ananya Nair",
+    "admissionDate": "2025-11-14",
+    "assignedDoctor": "Dr. Ankit Banerjee"
+  },
+  {
+    "id": "bed210",
+    "bedNumber": "B-210",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 0,
+    "isOccupied": false
+  },
+  {
+    "id": "bed211",
+    "bedNumber": "B-211",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 4,
+    "isOccupied": false
+  },
+  {
+    "id": "bed212",
+    "bedNumber": "GEN-311",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 0,
+    "isOccupied": false
+  },
+  {
+    "id": "bed213",
+    "bedNumber": "B-213",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 1,
+    "isOccupied": false
+  },
+  {
+    "id": "bed214",
+    "bedNumber": "B-214",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 4,
+    "isOccupied": true,
+    "patientId": "p1108",
+    "patientName": "Aadhya Malhotra",
+    "admissionDate": "2025-11-07",
+    "assignedDoctor": "Dr. Isha Singh"
+  },
+  {
+    "id": "bed215",
+    "bedNumber": "B-215",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 0,
+    "isOccupied": true,
+    "patientId": "p1098",
+    "patientName": "Priya Malhotra",
+    "admissionDate": "2025-11-13",
+    "assignedDoctor": "Dr. Ananya Gupta"
+  },
+  {
+    "id": "bed216",
+    "bedNumber": "B-216",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 0,
+    "isOccupied": false
+  },
+  {
+    "id": "bed217",
+    "bedNumber": "GEN-316",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 1,
+    "isOccupied": false
+  },
+  {
+    "id": "bed218",
+    "bedNumber": "ICU-218",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 0,
+    "isOccupied": true,
+    "patientId": "p1138",
+    "patientName": "Rahul Ghosh",
+    "admissionDate": "2025-11-11",
+    "expectedDischarge": "2025-11-24",
+    "assignedDoctor": "Dr. Ananya Malhotra"
+  },
+  {
+    "id": "bed219",
+    "bedNumber": "B-219",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 2,
+    "isOccupied": true,
+    "patientId": "p1095",
+    "patientName": "Vivaan Ghosh",
+    "admissionDate": "2025-11-16",
+    "assignedDoctor": "Dr. Nisha Sharma"
+  },
+  {
+    "id": "bed220",
+    "bedNumber": "B-220",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 3,
+    "isOccupied": true,
+    "patientId": "p1096",
+    "patientName": "Nisha Verma",
+    "admissionDate": "2025-11-14",
+    "assignedDoctor": "Dr. Ananya Malhotra"
+  },
+  {
+    "id": "bed221",
+    "bedNumber": "ICU-221",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 4,
+    "isOccupied": true,
+    "patientId": "p1082",
+    "patientName": "Sneha Reddy",
+    "admissionDate": "2025-11-04",
+    "expectedDischarge": "2025-12-02",
+    "assignedDoctor": "Dr. Rahul Krishnan"
+  },
+  {
+    "id": "bed222",
+    "bedNumber": "GEN-321",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 4,
+    "isOccupied": true,
+    "patientId": "p1050",
+    "patientName": "Neha Mehta",
+    "admissionDate": "2025-11-17",
+    "assignedDoctor": "Dr. Kavya Chopra"
+  },
+  {
+    "id": "bed223",
+    "bedNumber": "B-223",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 4,
+    "isOccupied": false
+  },
+  {
+    "id": "bed224",
+    "bedNumber": "GEN-323",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 1,
+    "isOccupied": false
+  },
+  {
+    "id": "bed225",
+    "bedNumber": "GEN-324",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 3,
+    "isOccupied": false
+  },
+  {
+    "id": "bed226",
+    "bedNumber": "B-226",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 2,
+    "isOccupied": true,
+    "patientId": "p1089",
+    "patientName": "Amit Patel",
+    "admissionDate": "2025-11-14",
+    "expectedDischarge": "2025-11-29",
+    "assignedDoctor": "Dr. Karan Krishnan"
+  },
+  {
+    "id": "bed227",
+    "bedNumber": "B-227",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 4,
+    "isOccupied": true,
+    "patientId": "p1077",
+    "patientName": "Arjun Patel",
+    "admissionDate": "2025-11-15",
+    "expectedDischarge": "2025-12-01",
+    "assignedDoctor": "Dr. Ananya Gupta"
+  },
+  {
+    "id": "bed228",
+    "bedNumber": "B-228",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 4,
+    "isOccupied": false
+  },
+  {
+    "id": "bed229",
+    "bedNumber": "GEN-328",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 3,
+    "isOccupied": false
+  },
+  {
+    "id": "bed230",
+    "bedNumber": "B-230",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 1,
+    "isOccupied": true,
+    "patientId": "p1082",
+    "patientName": "Arnav Gupta",
+    "admissionDate": "2025-11-20",
+    "expectedDischarge": "2025-11-28",
+    "assignedDoctor": "Dr. Rohan Mehta"
+  },
+  {
+    "id": "bed231",
+    "bedNumber": "B-231",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 2,
+    "isOccupied": false
+  },
+  {
+    "id": "bed232",
+    "bedNumber": "B-232",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 0,
+    "isOccupied": false
+  },
+  {
+    "id": "bed233",
+    "bedNumber": "GEN-332",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 0,
+    "isOccupied": false
+  },
+  {
+    "id": "bed234",
+    "bedNumber": "B-234",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 4,
+    "isOccupied": true,
+    "patientId": "p1045",
+    "patientName": "Aadhya Kapoor",
+    "admissionDate": "2025-11-16",
+    "expectedDischarge": "2025-12-01",
+    "assignedDoctor": "Dr. Rahul Reddy"
+  },
+  {
+    "id": "bed235",
+    "bedNumber": "GEN-334",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 0,
+    "isOccupied": true,
+    "patientId": "p1092",
+    "patientName": "Manish Sharma",
+    "admissionDate": "2025-11-19",
+    "expectedDischarge": "2025-11-26",
+    "assignedDoctor": "Dr. Rahul Reddy"
+  },
+  {
+    "id": "bed236",
+    "bedNumber": "B-236",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 0,
+    "isOccupied": true,
+    "patientId": "p1146",
+    "patientName": "Dev Krishnan",
+    "admissionDate": "2025-11-07",
+    "assignedDoctor": "Dr. Rohan Nair"
+  },
+  {
+    "id": "bed237",
+    "bedNumber": "B-237",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 2,
+    "isOccupied": false
+  },
+  {
+    "id": "bed238",
+    "bedNumber": "ICU-238",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 2,
+    "isOccupied": true,
+    "patientId": "p1080",
+    "patientName": "Riya Verma",
+    "admissionDate": "2025-11-08",
+    "expectedDischarge": "2025-12-03",
+    "assignedDoctor": "Dr. Isha Sharma"
+  },
+  {
+    "id": "bed239",
+    "bedNumber": "ICU-239",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 4,
+    "isOccupied": false
+  },
+  {
+    "id": "bed240",
+    "bedNumber": "GEN-339",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 4,
+    "isOccupied": true,
+    "patientId": "p1098",
+    "patientName": "Sneha Reddy",
+    "admissionDate": "2025-11-08",
+    "expectedDischarge": "2025-12-02",
+    "assignedDoctor": "Dr. Isha Sharma"
+  },
+  {
+    "id": "bed241",
+    "bedNumber": "B-241",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 2,
+    "isOccupied": true,
+    "patientId": "p1119",
+    "patientName": "Kabir Sharma",
+    "admissionDate": "2025-11-06",
+    "expectedDischarge": "2025-12-02",
+    "assignedDoctor": "Dr. Rahul Krishnan"
+  },
+  {
+    "id": "bed242",
+    "bedNumber": "B-242",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 0,
+    "isOccupied": false
+  },
+  {
+    "id": "bed243",
+    "bedNumber": "ICU-243",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 1,
+    "isOccupied": false
+  },
+  {
+    "id": "bed244",
+    "bedNumber": "B-244",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 3,
+    "isOccupied": true,
+    "patientId": "p1085",
+    "patientName": "Ananya Malhotra",
+    "admissionDate": "2025-11-15",
+    "assignedDoctor": "Dr. Rohan Nair"
+  },
+  {
+    "id": "bed245",
+    "bedNumber": "ICU-245",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 4,
+    "isOccupied": false
+  },
+  {
+    "id": "bed246",
+    "bedNumber": "B-246",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 4,
+    "isOccupied": true,
+    "patientId": "p1041",
+    "patientName": "Ananya Bose",
+    "admissionDate": "2025-11-16",
+    "expectedDischarge": "2025-11-29",
+    "assignedDoctor": "Dr. Ankit Banerjee"
+  },
+  {
+    "id": "bed247",
+    "bedNumber": "ICU-247",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 4,
+    "isOccupied": false
+  },
+  {
+    "id": "bed248",
+    "bedNumber": "B-248",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 2,
+    "isOccupied": true,
+    "patientId": "p1099",
+    "patientName": "Rahul Verma",
+    "admissionDate": "2025-11-05",
+    "expectedDischarge": "2025-11-30",
+    "assignedDoctor": "Dr. Kabir Patel"
+  },
+  {
+    "id": "bed249",
+    "bedNumber": "GEN-348",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 1,
+    "isOccupied": false
+  },
+  {
+    "id": "bed250",
+    "bedNumber": "GEN-349",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 4,
+    "isOccupied": false
+  },
+  {
+    "id": "bed251",
+    "bedNumber": "GEN-350",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 4,
+    "isOccupied": true,
+    "patientId": "p1133",
+    "patientName": "Arjun Patel",
+    "admissionDate": "2025-11-08",
+    "assignedDoctor": "Dr. Isha Sharma"
+  },
+  {
+    "id": "bed252",
+    "bedNumber": "B-252",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 2,
+    "isOccupied": true,
+    "patientId": "p1041",
+    "patientName": "Pooja Krishnan",
+    "admissionDate": "2025-11-14",
+    "expectedDischarge": "2025-11-28",
+    "assignedDoctor": "Dr. Rahul Reddy"
+  },
+  {
+    "id": "bed253",
+    "bedNumber": "B-253",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 4,
+    "isOccupied": false
+  },
+  {
+    "id": "bed254",
+    "bedNumber": "ICU-254",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 2,
+    "isOccupied": false
+  },
+  {
+    "id": "bed255",
+    "bedNumber": "ICU-255",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 4,
+    "isOccupied": true,
+    "patientId": "p1071",
+    "patientName": "Riya Nair",
+    "admissionDate": "2025-11-05",
+    "expectedDischarge": "2025-11-26",
+    "assignedDoctor": "Dr. Rohan Nair"
+  },
+  {
+    "id": "bed256",
+    "bedNumber": "GEN-355",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 0,
+    "isOccupied": false
+  },
+  {
+    "id": "bed257",
+    "bedNumber": "GEN-356",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 3,
+    "isOccupied": false
+  },
+  {
+    "id": "bed258",
+    "bedNumber": "ICU-258",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 1,
+    "isOccupied": false
+  },
+  {
+    "id": "bed259",
+    "bedNumber": "GEN-358",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 3,
+    "isOccupied": false
+  },
+  {
+    "id": "bed260",
+    "bedNumber": "B-260",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 1,
+    "isOccupied": true,
+    "patientId": "p1049",
+    "patientName": "Amit Chopra",
+    "admissionDate": "2025-11-17",
+    "assignedDoctor": "Dr. Ankit Banerjee"
+  },
+  {
+    "id": "bed261",
+    "bedNumber": "GEN-360",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 4,
+    "isOccupied": false
+  },
+  {
+    "id": "bed262",
+    "bedNumber": "B-262",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 0,
+    "isOccupied": false
+  },
+  {
+    "id": "bed263",
+    "bedNumber": "GEN-362",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 4,
+    "isOccupied": false
+  },
+  {
+    "id": "bed264",
+    "bedNumber": "B-264",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 1,
+    "isOccupied": false
+  },
+  {
+    "id": "bed265",
+    "bedNumber": "B-265",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 4,
+    "isOccupied": true,
+    "patientId": "p1093",
+    "patientName": "Neha Nair",
+    "admissionDate": "2025-11-05",
+    "assignedDoctor": "Dr. Aadhya Menon"
+  },
+  {
+    "id": "bed266",
+    "bedNumber": "B-266",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 2,
+    "isOccupied": false
+  },
+  {
+    "id": "bed267",
+    "bedNumber": "B-267",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 1,
+    "isOccupied": true,
+    "patientId": "p1139",
+    "patientName": "Arjun Kaur",
+    "admissionDate": "2025-11-14",
+    "assignedDoctor": "Dr. Kavya Chopra"
+  },
+  {
+    "id": "bed268",
+    "bedNumber": "B-268",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 2,
+    "isOccupied": false
+  },
+  {
+    "id": "bed269",
+    "bedNumber": "B-269",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 3,
+    "isOccupied": true,
+    "patientId": "p1120",
+    "patientName": "Manish Verma",
+    "admissionDate": "2025-11-21",
+    "expectedDischarge": "2025-11-26",
+    "assignedDoctor": "Dr. Aadhya Menon"
+  },
+  {
+    "id": "bed270",
+    "bedNumber": "GEN-369",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 4,
+    "isOccupied": false
+  },
+  {
+    "id": "bed271",
+    "bedNumber": "B-271",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 4,
+    "isOccupied": false
+  },
+  {
+    "id": "bed272",
+    "bedNumber": "ICU-272",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 4,
+    "isOccupied": true,
+    "patientId": "p1091",
+    "patientName": "Arjun Nair",
+    "admissionDate": "2025-11-22",
+    "expectedDischarge": "2025-11-25",
+    "assignedDoctor": "Dr. Rahul Krishnan"
+  },
+  {
+    "id": "bed273",
+    "bedNumber": "GEN-372",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 1,
+    "isOccupied": false
+  },
+  {
+    "id": "bed274",
+    "bedNumber": "ICU-274",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 3,
+    "isOccupied": false
+  },
+  {
+    "id": "bed275",
+    "bedNumber": "GEN-374",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 1,
+    "isOccupied": true,
+    "patientId": "p1146",
+    "patientName": "Rahul Mehta",
+    "admissionDate": "2025-11-07",
+    "expectedDischarge": "2025-12-02",
+    "assignedDoctor": "Dr. Kavya Chopra"
+  },
+  {
+    "id": "bed276",
+    "bedNumber": "B-276",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 3,
+    "isOccupied": false
+  },
+  {
+    "id": "bed277",
+    "bedNumber": "B-277",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 2,
+    "isOccupied": false
+  },
+  {
+    "id": "bed278",
+    "bedNumber": "B-278",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 1,
+    "isOccupied": false
+  },
+  {
+    "id": "bed279",
+    "bedNumber": "ICU-279",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 2,
+    "isOccupied": false
+  },
+  {
+    "id": "bed280",
+    "bedNumber": "B-280",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 0,
+    "isOccupied": false
+  },
+  {
+    "id": "bed281",
+    "bedNumber": "B-281",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 1,
+    "isOccupied": false
+  },
+  {
+    "id": "bed282",
+    "bedNumber": "GEN-381",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 2,
+    "isOccupied": false
+  },
+  {
+    "id": "bed283",
+    "bedNumber": "ICU-283",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 4,
+    "isOccupied": true,
+    "patientId": "p1135",
+    "patientName": "Neha Malhotra",
+    "admissionDate": "2025-11-04",
+    "expectedDischarge": "2025-12-01",
+    "assignedDoctor": "Dr. Karan Krishnan"
+  },
+  {
+    "id": "bed284",
+    "bedNumber": "ICU-284",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 2,
+    "isOccupied": true,
+    "patientId": "p1142",
+    "patientName": "Ankit Desai",
+    "admissionDate": "2025-11-13",
+    "assignedDoctor": "Dr. Kavya Chopra"
+  },
+  {
+    "id": "bed285",
+    "bedNumber": "B-285",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 2,
+    "isOccupied": false
+  },
+  {
+    "id": "bed286",
+    "bedNumber": "B-286",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 0,
+    "isOccupied": true,
+    "patientId": "p1147",
+    "patientName": "Arjun Krishnan",
+    "admissionDate": "2025-11-15",
+    "assignedDoctor": "Dr. Aadhya Menon"
+  },
+  {
+    "id": "bed287",
+    "bedNumber": "ICU-287",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 2,
+    "isOccupied": false
+  },
+  {
+    "id": "bed288",
+    "bedNumber": "B-288",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 2,
+    "isOccupied": false
+  },
+  {
+    "id": "bed289",
+    "bedNumber": "B-289",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 4,
+    "isOccupied": true,
+    "patientId": "p1095",
+    "patientName": "Ananya Malhotra",
+    "admissionDate": "2025-11-17",
+    "expectedDischarge": "2025-11-28",
+    "assignedDoctor": "Dr. Kavya Patel"
+  },
+  {
+    "id": "bed290",
+    "bedNumber": "ICU-290",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 4,
+    "isOccupied": false
+  },
+  {
+    "id": "bed291",
+    "bedNumber": "B-291",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 4,
+    "isOccupied": false
+  },
+  {
+    "id": "bed292",
+    "bedNumber": "B-292",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 0,
+    "isOccupied": false
+  },
+  {
+    "id": "bed293",
+    "bedNumber": "B-293",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 1,
+    "isOccupied": false
+  },
+  {
+    "id": "bed294",
+    "bedNumber": "ICU-294",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 4,
+    "isOccupied": false
+  },
+  {
+    "id": "bed295",
+    "bedNumber": "GEN-394",
+    "bedType": "General",
+    "ward": "General Ward",
+    "floor": 2,
+    "isOccupied": false
+  },
+  {
+    "id": "bed296",
+    "bedNumber": "B-296",
+    "bedType": "Emergency",
+    "ward": "Emergency Ward",
+    "floor": 1,
+    "isOccupied": false
+  },
+  {
+    "id": "bed297",
+    "bedNumber": "B-297",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 0,
+    "isOccupied": false
+  },
+  {
+    "id": "bed298",
+    "bedNumber": "B-298",
+    "bedType": "Private",
+    "ward": "Private Ward",
+    "floor": 1,
+    "isOccupied": false
+  },
+  {
+    "id": "bed299",
+    "bedNumber": "ICU-299",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 0,
+    "isOccupied": false
+  },
+  {
+    "id": "bed300",
+    "bedNumber": "ICU-300",
+    "bedType": "ICU",
+    "ward": "ICU Ward",
+    "floor": 0,
+    "isOccupied": false
+  }
+]

@@ -1,0 +1,818 @@
+{
+  "ambulances": [
+    {
+      "id": "amb1231",
+      "vehicleNumber": "MH-1888",
+      "status": "En Route",
+      "location": "Mumbai",
+      "crew": [
+        "Sunita Iyer",
+        "Meera Menon"
+      ]
+    },
+    {
+      "id": "amb1232",
+      "vehicleNumber": "MH-7854",
+      "status": "Maintenance",
+      "location": "Nagpur",
+      "crew": [
+        "Sanya Chopra",
+        "Manish Reddy"
+      ],
+      "estimatedArrival": "2025-11-23T17:42:37.071Z"
+    },
+    {
+      "id": "amb1233",
+      "vehicleNumber": "MH-9030",
+      "status": "Maintenance",
+      "location": "Hyderabad",
+      "crew": [
+        "Neha Kaur",
+        "Dev Krishnan"
+      ]
+    },
+    {
+      "id": "amb1234",
+      "vehicleNumber": "MH-3630",
+      "status": "Transporting",
+      "location": "Coimbatore",
+      "crew": [
+        "Diya Desai",
+        "Siddharth Malhotra"
+      ]
+    },
+    {
+      "id": "amb1235",
+      "vehicleNumber": "MH-1610",
+      "status": "Available",
+      "location": "Lucknow",
+      "crew": [
+        "Rohit Gupta",
+        "Arnav Gupta"
+      ],
+      "estimatedArrival": "2025-11-23T17:25:37.071Z"
+    },
+    {
+      "id": "amb1236",
+      "vehicleNumber": "MH-9572",
+      "status": "En Route",
+      "location": "Surat",
+      "crew": [
+        "Isha Malhotra",
+        "Nisha Patel"
+      ],
+      "estimatedArrival": "2025-11-23T17:53:37.071Z"
+    },
+    {
+      "id": "amb1237",
+      "vehicleNumber": "MH-5579",
+      "status": "Transporting",
+      "location": "Visakhapatnam",
+      "crew": [
+        "Sneha Kaur",
+        "Aarav Bose"
+      ]
+    },
+    {
+      "id": "amb1238",
+      "vehicleNumber": "MH-7506",
+      "status": "Maintenance",
+      "location": "Kolkata",
+      "crew": [
+        "Manish Gupta",
+        "Meera Reddy"
+      ]
+    },
+    {
+      "id": "amb1239",
+      "vehicleNumber": "MH-3657",
+      "status": "Maintenance",
+      "location": "Chennai",
+      "crew": [
+        "Nisha Patel",
+        "Isha Menon"
+      ]
+    },
+    {
+      "id": "amb1240",
+      "vehicleNumber": "MH-7621",
+      "status": "Maintenance",
+      "location": "Thiruvananthapuram",
+      "crew": [
+        "Aditya Singh",
+        "Amit Sharma"
+      ],
+      "estimatedArrival": "2025-11-23T17:57:37.071Z"
+    },
+    {
+      "id": "amb1241",
+      "vehicleNumber": "MH-4448",
+      "status": "At Scene",
+      "location": "Jaipur",
+      "crew": [
+        "Aadhya Joshi",
+        "Aarav Bose"
+      ],
+      "estimatedArrival": "2025-11-23T17:59:37.071Z"
+    },
+    {
+      "id": "amb1242",
+      "vehicleNumber": "MH-6000",
+      "status": "Maintenance",
+      "location": "Indore",
+      "crew": [
+        "Dev Bose",
+        "Aarav Menon"
+      ],
+      "estimatedArrival": "2025-11-23T18:00:37.071Z"
+    }
+  ],
+  "emergencyCases": [
+    {
+      "id": "EM1243",
+      "patientName": "Pooja Krishnan",
+      "age": 7,
+      "gender": "Male",
+      "condition": "Breathlessness",
+      "severity": "Critical",
+      "arrivalTime": "2025-11-23T17:20:37.071Z",
+      "status": "Incoming",
+      "estimatedTime": "54 mins",
+      "vitals": {
+        "bloodPressure": "143/109",
+        "heartRate": 73,
+        "temperature": 37.9,
+        "oxygenSaturation": 96
+      }
+    },
+    {
+      "id": "EM1244",
+      "patientName": "Rohit Kaur",
+      "age": 13,
+      "gender": "Male",
+      "condition": "Seizure",
+      "severity": "Low",
+      "arrivalTime": "2025-11-23T17:20:37.071Z",
+      "status": "Discharged",
+      "vitals": {
+        "bloodPressure": "148/96",
+        "heartRate": 117,
+        "temperature": 36.6,
+        "oxygenSaturation": 97
+      }
+    },
+    {
+      "id": "EM1245",
+      "patientName": "Riya Nair",
+      "age": 40,
+      "gender": "Male",
+      "condition": "Fracture",
+      "severity": "Critical",
+      "arrivalTime": "2025-11-23T17:20:37.071Z",
+      "status": "Stabilized",
+      "vitals": {
+        "bloodPressure": "142/102",
+        "heartRate": 88,
+        "temperature": 36.1,
+        "oxygenSaturation": 80
+      }
+    },
+    {
+      "id": "EM1246",
+      "patientName": "Vivaan Ghosh",
+      "age": 23,
+      "gender": "Male",
+      "condition": "Dehydration",
+      "severity": "Low",
+      "arrivalTime": "2025-11-23T17:20:37.071Z",
+      "status": "Stabilized",
+      "estimatedTime": "38 mins",
+      "vitals": {
+        "bloodPressure": "92/107",
+        "heartRate": 69,
+        "temperature": 39,
+        "oxygenSaturation": 94
+      }
+    },
+    {
+      "id": "EM1247",
+      "patientName": "Aditya Chopra",
+      "age": 18,
+      "gender": "Female",
+      "condition": "Breathlessness",
+      "severity": "Critical",
+      "arrivalTime": "2025-11-23T17:20:37.071Z",
+      "status": "Discharged",
+      "estimatedTime": "21 mins",
+      "vitals": {
+        "bloodPressure": "104/110",
+        "heartRate": 89,
+        "temperature": 36.9,
+        "oxygenSaturation": 93
+      }
+    },
+    {
+      "id": "EM1248",
+      "patientName": "Aditya Gupta",
+      "age": 80,
+      "gender": "Male",
+      "condition": "Fracture",
+      "severity": "Low",
+      "arrivalTime": "2025-11-23T17:20:37.071Z",
+      "status": "Stabilized",
+      "assignedDoctor": "Dr. Isha Singh",
+      "estimatedTime": "8 mins",
+      "vitals": {
+        "bloodPressure": "115/95",
+        "heartRate": 101,
+        "temperature": 37,
+        "oxygenSaturation": 83
+      }
+    },
+    {
+      "id": "EM1249",
+      "patientName": "Diya Chopra",
+      "age": 37,
+      "gender": "Female",
+      "condition": "Seizure",
+      "severity": "Medium",
+      "arrivalTime": "2025-11-23T17:20:37.071Z",
+      "status": "Stabilized",
+      "estimatedTime": "52 mins",
+      "vitals": {
+        "bloodPressure": "131/110",
+        "heartRate": 105,
+        "temperature": 36.5,
+        "oxygenSaturation": 94
+      }
+    },
+    {
+      "id": "EM1250",
+      "patientName": "Pooja Kapoor",
+      "age": 60,
+      "gender": "Female",
+      "condition": "Fracture",
+      "severity": "High",
+      "arrivalTime": "2025-11-23T17:20:37.071Z",
+      "status": "Incoming",
+      "vitals": {
+        "bloodPressure": "99/96",
+        "heartRate": 79,
+        "temperature": 37.2,
+        "oxygenSaturation": 96
+      }
+    },
+    {
+      "id": "EM1251",
+      "patientName": "Riya Krishnan",
+      "age": 21,
+      "gender": "Female",
+      "condition": "Breathlessness",
+      "severity": "Low",
+      "arrivalTime": "2025-11-23T17:20:37.071Z",
+      "status": "Discharged",
+      "estimatedTime": "46 mins",
+      "vitals": {
+        "bloodPressure": "125/96",
+        "heartRate": 77,
+        "temperature": 38.9,
+        "oxygenSaturation": 91
+      }
+    },
+    {
+      "id": "EM1252",
+      "patientName": "Rahul Mehta",
+      "age": 18,
+      "gender": "Male",
+      "condition": "Seizure",
+      "severity": "Critical",
+      "arrivalTime": "2025-11-23T17:20:37.071Z",
+      "status": "In Treatment",
+      "assignedDoctor": "Dr. Aadhya Menon",
+      "estimatedTime": "38 mins",
+      "vitals": {
+        "bloodPressure": "102/108",
+        "heartRate": 86,
+        "temperature": 38.4,
+        "oxygenSaturation": 96
+      }
+    },
+    {
+      "id": "EM1253",
+      "patientName": "Rahul Desai",
+      "age": 90,
+      "gender": "Male",
+      "condition": "Chest Pain",
+      "severity": "High",
+      "arrivalTime": "2025-11-23T17:20:37.071Z",
+      "status": "Incoming",
+      "estimatedTime": "5 mins",
+      "vitals": {
+        "bloodPressure": "126/98",
+        "heartRate": 86,
+        "temperature": 37,
+        "oxygenSaturation": 96
+      }
+    },
+    {
+      "id": "EM1254",
+      "patientName": "Rohit Kapoor",
+      "age": 57,
+      "gender": "Female",
+      "condition": "Breathlessness",
+      "severity": "Medium",
+      "arrivalTime": "2025-11-23T17:20:37.071Z",
+      "status": "Incoming",
+      "assignedDoctor": "Dr. Rohit Menon",
+      "estimatedTime": "21 mins",
+      "vitals": {
+        "bloodPressure": "107/111",
+        "heartRate": 124,
+        "temperature": 36.2,
+        "oxygenSaturation": 98
+      }
+    },
+    {
+      "id": "EM1255",
+      "patientName": "Rohit Reddy",
+      "age": 47,
+      "gender": "Female",
+      "condition": "Seizure",
+      "severity": "Low",
+      "arrivalTime": "2025-11-23T17:20:37.071Z",
+      "status": "In Treatment",
+      "assignedDoctor": "Dr. Karan Krishnan",
+      "estimatedTime": "27 mins",
+      "vitals": {
+        "bloodPressure": "139/87",
+        "heartRate": 109,
+        "temperature": 38.6,
+        "oxygenSaturation": 80
+      }
+    },
+    {
+      "id": "EM1256",
+      "patientName": "Rahul Verma",
+      "age": 14,
+      "gender": "Female",
+      "condition": "RTA",
+      "severity": "Critical",
+      "arrivalTime": "2025-11-23T17:20:37.071Z",
+      "status": "Incoming",
+      "assignedDoctor": "Dr. Rohit Menon",
+      "vitals": {
+        "bloodPressure": "176/96",
+        "heartRate": 115,
+        "temperature": 36,
+        "oxygenSaturation": 87
+      }
+    },
+    {
+      "id": "EM1257",
+      "patientName": "Rahul Banerjee",
+      "age": 13,
+      "gender": "Female",
+      "condition": "RTA",
+      "severity": "Medium",
+      "arrivalTime": "2025-11-23T17:20:37.071Z",
+      "status": "In Treatment",
+      "assignedDoctor": "Dr. Kavya Malhotra",
+      "estimatedTime": "53 mins",
+      "vitals": {
+        "bloodPressure": "104/63",
+        "heartRate": 50,
+        "temperature": 36.9,
+        "oxygenSaturation": 100
+      }
+    },
+    {
+      "id": "EM1258",
+      "patientName": "Neha Mehta",
+      "age": 32,
+      "gender": "Male",
+      "condition": "RTA",
+      "severity": "Medium",
+      "arrivalTime": "2025-11-23T17:20:37.071Z",
+      "status": "Stabilized",
+      "assignedDoctor": "Dr. Rahul Krishnan",
+      "estimatedTime": "50 mins",
+      "vitals": {
+        "bloodPressure": "115/84",
+        "heartRate": 126,
+        "temperature": 38.9,
+        "oxygenSaturation": 83
+      }
+    },
+    {
+      "id": "EM1259",
+      "patientName": "Aarav Gupta",
+      "age": 19,
+      "gender": "Male",
+      "condition": "Dehydration",
+      "severity": "Medium",
+      "arrivalTime": "2025-11-23T17:20:37.071Z",
+      "status": "In Treatment",
+      "estimatedTime": "11 mins",
+      "vitals": {
+        "bloodPressure": "103/101",
+        "heartRate": 109,
+        "temperature": 37.1,
+        "oxygenSaturation": 96
+      }
+    },
+    {
+      "id": "EM1260",
+      "patientName": "Isha Krishnan",
+      "age": 49,
+      "gender": "Female",
+      "condition": "Seizure",
+      "severity": "Critical",
+      "arrivalTime": "2025-11-23T17:20:37.071Z",
+      "status": "Stabilized",
+      "assignedDoctor": "Dr. Kavya Chopra",
+      "estimatedTime": "40 mins",
+      "vitals": {
+        "bloodPressure": "91/60",
+        "heartRate": 98,
+        "temperature": 38.5,
+        "oxygenSaturation": 84
+      }
+    },
+    {
+      "id": "EM1261",
+      "patientName": "Rahul Verma",
+      "age": 61,
+      "gender": "Female",
+      "condition": "Fracture",
+      "severity": "Medium",
+      "arrivalTime": "2025-11-23T17:20:37.071Z",
+      "status": "In Treatment",
+      "assignedDoctor": "Dr. Rohan Nair",
+      "estimatedTime": "12 mins",
+      "vitals": {
+        "bloodPressure": "116/107",
+        "heartRate": 61,
+        "temperature": 37.9,
+        "oxygenSaturation": 88
+      }
+    },
+    {
+      "id": "EM1262",
+      "patientName": "Priya Chopra",
+      "age": 22,
+      "gender": "Male",
+      "condition": "Seizure",
+      "severity": "Medium",
+      "arrivalTime": "2025-11-23T17:20:37.071Z",
+      "status": "Discharged",
+      "assignedDoctor": "Dr. Aadhya Verma",
+      "estimatedTime": "51 mins",
+      "vitals": {
+        "bloodPressure": "145/115",
+        "heartRate": 66,
+        "temperature": 38.1,
+        "oxygenSaturation": 88
+      }
+    },
+    {
+      "id": "EM1263",
+      "patientName": "Arjun Malhotra",
+      "age": 11,
+      "gender": "Female",
+      "condition": "Fracture",
+      "severity": "Low",
+      "arrivalTime": "2025-11-23T17:20:37.071Z",
+      "status": "Incoming",
+      "estimatedTime": "55 mins",
+      "vitals": {
+        "bloodPressure": "135/75",
+        "heartRate": 93,
+        "temperature": 36,
+        "oxygenSaturation": 90
+      }
+    },
+    {
+      "id": "EM1264",
+      "patientName": "Manish Patel",
+      "age": 58,
+      "gender": "Male",
+      "condition": "Chest Pain",
+      "severity": "High",
+      "arrivalTime": "2025-11-23T17:20:37.071Z",
+      "status": "Discharged",
+      "assignedDoctor": "Dr. Aadhya Menon",
+      "estimatedTime": "8 mins",
+      "vitals": {
+        "bloodPressure": "94/107",
+        "heartRate": 54,
+        "temperature": 37.9,
+        "oxygenSaturation": 83
+      }
+    },
+    {
+      "id": "EM1265",
+      "patientName": "Aditya Mehta",
+      "age": 88,
+      "gender": "Male",
+      "condition": "Dehydration",
+      "severity": "Low",
+      "arrivalTime": "2025-11-23T17:20:37.071Z",
+      "status": "In Treatment",
+      "estimatedTime": "57 mins",
+      "vitals": {
+        "bloodPressure": "102/106",
+        "heartRate": 103,
+        "temperature": 36.1,
+        "oxygenSaturation": 98
+      }
+    },
+    {
+      "id": "EM1266",
+      "patientName": "Isha Gupta",
+      "age": 44,
+      "gender": "Female",
+      "condition": "Seizure",
+      "severity": "Critical",
+      "arrivalTime": "2025-11-23T17:20:37.071Z",
+      "status": "Discharged",
+      "estimatedTime": "19 mins",
+      "vitals": {
+        "bloodPressure": "118/115",
+        "heartRate": 92,
+        "temperature": 38,
+        "oxygenSaturation": 93
+      }
+    },
+    {
+      "id": "EM1267",
+      "patientName": "Kavya Mehta",
+      "age": 56,
+      "gender": "Male",
+      "condition": "Seizure",
+      "severity": "Low",
+      "arrivalTime": "2025-11-23T17:20:37.071Z",
+      "status": "Discharged",
+      "assignedDoctor": "Dr. Manish Iyer",
+      "vitals": {
+        "bloodPressure": "114/87",
+        "heartRate": 124,
+        "temperature": 37.6,
+        "oxygenSaturation": 95
+      }
+    },
+    {
+      "id": "EM1268",
+      "patientName": "Aadhya Kaur",
+      "age": 22,
+      "gender": "Female",
+      "condition": "Fracture",
+      "severity": "High",
+      "arrivalTime": "2025-11-23T17:20:37.071Z",
+      "status": "Discharged",
+      "vitals": {
+        "bloodPressure": "161/108",
+        "heartRate": 128,
+        "temperature": 36.9,
+        "oxygenSaturation": 100
+      }
+    },
+    {
+      "id": "EM1269",
+      "patientName": "Amit Chopra",
+      "age": 29,
+      "gender": "Male",
+      "condition": "Breathlessness",
+      "severity": "Low",
+      "arrivalTime": "2025-11-23T17:20:37.071Z",
+      "status": "Stabilized",
+      "estimatedTime": "35 mins",
+      "vitals": {
+        "bloodPressure": "169/80",
+        "heartRate": 60,
+        "temperature": 38.3,
+        "oxygenSaturation": 84
+      }
+    },
+    {
+      "id": "EM1270",
+      "patientName": "Priya Malhotra",
+      "age": 42,
+      "gender": "Male",
+      "condition": "Breathlessness",
+      "severity": "Low",
+      "arrivalTime": "2025-11-23T17:20:37.071Z",
+      "status": "In Treatment",
+      "estimatedTime": "49 mins",
+      "vitals": {
+        "bloodPressure": "154/116",
+        "heartRate": 135,
+        "temperature": 36.8,
+        "oxygenSaturation": 89
+      }
+    },
+    {
+      "id": "EM1271",
+      "patientName": "Aarav Gupta",
+      "age": 36,
+      "gender": "Female",
+      "condition": "Chest Pain",
+      "severity": "High",
+      "arrivalTime": "2025-11-23T17:20:37.071Z",
+      "status": "In Treatment",
+      "assignedDoctor": "Dr. Isha Singh",
+      "estimatedTime": "17 mins",
+      "vitals": {
+        "bloodPressure": "144/109",
+        "heartRate": 119,
+        "temperature": 38.4,
+        "oxygenSaturation": 88
+      }
+    },
+    {
+      "id": "EM1272",
+      "patientName": "Kabir Gupta",
+      "age": 45,
+      "gender": "Male",
+      "condition": "RTA",
+      "severity": "Low",
+      "arrivalTime": "2025-11-23T17:20:37.071Z",
+      "status": "Stabilized",
+      "assignedDoctor": "Dr. Amit Chopra",
+      "vitals": {
+        "bloodPressure": "156/101",
+        "heartRate": 115,
+        "temperature": 36.3,
+        "oxygenSaturation": 90
+      }
+    },
+    {
+      "id": "EM1273",
+      "patientName": "Neha Nair",
+      "age": 63,
+      "gender": "Female",
+      "condition": "Fracture",
+      "severity": "Critical",
+      "arrivalTime": "2025-11-23T17:20:37.071Z",
+      "status": "Stabilized",
+      "estimatedTime": "59 mins",
+      "vitals": {
+        "bloodPressure": "167/87",
+        "heartRate": 110,
+        "temperature": 36.4,
+        "oxygenSaturation": 85
+      }
+    },
+    {
+      "id": "EM1274",
+      "patientName": "Siddharth Malhotra",
+      "age": 43,
+      "gender": "Female",
+      "condition": "Chest Pain",
+      "severity": "Medium",
+      "arrivalTime": "2025-11-23T17:20:37.071Z",
+      "status": "Discharged",
+      "estimatedTime": "37 mins",
+      "vitals": {
+        "bloodPressure": "142/67",
+        "heartRate": 65,
+        "temperature": 38.2,
+        "oxygenSaturation": 80
+      }
+    },
+    {
+      "id": "EM1275",
+      "patientName": "Pooja Krishnan",
+      "age": 89,
+      "gender": "Female",
+      "condition": "Fracture",
+      "severity": "Critical",
+      "arrivalTime": "2025-11-23T17:20:37.071Z",
+      "status": "Incoming",
+      "estimatedTime": "9 mins",
+      "vitals": {
+        "bloodPressure": "140/104",
+        "heartRate": 133,
+        "temperature": 38.6,
+        "oxygenSaturation": 94
+      }
+    },
+    {
+      "id": "EM1276",
+      "patientName": "Rahul Kaur",
+      "age": 61,
+      "gender": "Male",
+      "condition": "Dehydration",
+      "severity": "Medium",
+      "arrivalTime": "2025-11-23T17:20:37.071Z",
+      "status": "Discharged",
+      "vitals": {
+        "bloodPressure": "118/111",
+        "heartRate": 90,
+        "temperature": 36.6,
+        "oxygenSaturation": 95
+      }
+    },
+    {
+      "id": "EM1277",
+      "patientName": "Ananya Menon",
+      "age": 79,
+      "gender": "Female",
+      "condition": "RTA",
+      "severity": "Low",
+      "arrivalTime": "2025-11-23T17:20:37.071Z",
+      "status": "Discharged",
+      "vitals": {
+        "bloodPressure": "108/93",
+        "heartRate": 139,
+        "temperature": 38.3,
+        "oxygenSaturation": 90
+      }
+    },
+    {
+      "id": "EM1278",
+      "patientName": "Neha Nair",
+      "age": 69,
+      "gender": "Male",
+      "condition": "Seizure",
+      "severity": "Medium",
+      "arrivalTime": "2025-11-23T17:20:37.071Z",
+      "status": "Incoming",
+      "assignedDoctor": "Dr. Kavya Malhotra",
+      "vitals": {
+        "bloodPressure": "121/79",
+        "heartRate": 82,
+        "temperature": 36.9,
+        "oxygenSaturation": 90
+      }
+    },
+    {
+      "id": "EM1279",
+      "patientName": "Samar Reddy",
+      "age": 22,
+      "gender": "Male",
+      "condition": "Breathlessness",
+      "severity": "High",
+      "arrivalTime": "2025-11-23T17:20:37.071Z",
+      "status": "In Treatment",
+      "assignedDoctor": "Dr. Kabir Patel",
+      "estimatedTime": "53 mins",
+      "vitals": {
+        "bloodPressure": "141/71",
+        "heartRate": 119,
+        "temperature": 36.5,
+        "oxygenSaturation": 97
+      }
+    },
+    {
+      "id": "EM1280",
+      "patientName": "Rohit Menon",
+      "age": 55,
+      "gender": "Female",
+      "condition": "RTA",
+      "severity": "Medium",
+      "arrivalTime": "2025-11-23T17:20:37.071Z",
+      "status": "Incoming",
+      "estimatedTime": "26 mins",
+      "vitals": {
+        "bloodPressure": "127/91",
+        "heartRate": 90,
+        "temperature": 36.7,
+        "oxygenSaturation": 88
+      }
+    },
+    {
+      "id": "EM1281",
+      "patientName": "Arnav Reddy",
+      "age": 20,
+      "gender": "Female",
+      "condition": "Breathlessness",
+      "severity": "High",
+      "arrivalTime": "2025-11-23T17:20:37.071Z",
+      "status": "Incoming",
+      "estimatedTime": "11 mins",
+      "vitals": {
+        "bloodPressure": "131/84",
+        "heartRate": 121,
+        "temperature": 38.4,
+        "oxygenSaturation": 85
+      }
+    },
+    {
+      "id": "EM1282",
+      "patientName": "Nisha Verma",
+      "age": 45,
+      "gender": "Male",
+      "condition": "RTA",
+      "severity": "High",
+      "arrivalTime": "2025-11-23T17:20:37.071Z",
+      "status": "In Treatment",
+      "estimatedTime": "11 mins",
+      "vitals": {
+        "bloodPressure": "145/110",
+        "heartRate": 92,
+        "temperature": 37.5,
+        "oxygenSaturation": 86
+      }
+    }
+  ]
+}

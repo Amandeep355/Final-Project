@@ -1,0 +1,2449 @@
+{
+  "medications": [
+    {
+      "id": "MED1546",
+      "name": "Azithromycin",
+      "genericName": "Azithromycin",
+      "category": "Antacid",
+      "dosageForm": "Capsule",
+      "strength": "256mg",
+      "currentStock": 632,
+      "minStock": 34,
+      "maxStock": 1035,
+      "unitPrice": 59.9,
+      "expiryDate": "2027-01-16",
+      "batchNumber": "B5472",
+      "supplier": "Goyette and Sons"
+    },
+    {
+      "id": "MED1547",
+      "name": "Pantoprazole",
+      "genericName": "Pantoprazole",
+      "category": "Analgesic",
+      "dosageForm": "Cream",
+      "strength": "88mg",
+      "currentStock": 119,
+      "minStock": 143,
+      "maxStock": 864,
+      "unitPrice": 106.35,
+      "expiryDate": "2028-04-07",
+      "batchNumber": "B2184",
+      "supplier": "Corwin - Daugherty"
+    },
+    {
+      "id": "MED1548",
+      "name": "Cetirizine",
+      "genericName": "Cetirizine",
+      "category": "Antacid",
+      "dosageForm": "Capsule",
+      "strength": "80mg",
+      "currentStock": 366,
+      "minStock": 187,
+      "maxStock": 711,
+      "unitPrice": 9.62,
+      "expiryDate": "2027-10-06",
+      "batchNumber": "B4002",
+      "supplier": "Runolfsson, Hane and Roberts"
+    },
+    {
+      "id": "MED1549",
+      "name": "Cetirizine",
+      "genericName": "Cetirizine",
+      "category": "Analgesic",
+      "dosageForm": "Syrup",
+      "strength": "49mg",
+      "currentStock": 276,
+      "minStock": 105,
+      "maxStock": 1865,
+      "unitPrice": 30.87,
+      "expiryDate": "2027-05-01",
+      "batchNumber": "B7230",
+      "supplier": "Borer and Sons"
+    },
+    {
+      "id": "MED1550",
+      "name": "Cetirizine",
+      "genericName": "Cetirizine",
+      "category": "Analgesic",
+      "dosageForm": "Capsule",
+      "strength": "91mg",
+      "currentStock": 722,
+      "minStock": 160,
+      "maxStock": 1260,
+      "unitPrice": 85.93,
+      "expiryDate": "2026-01-17",
+      "batchNumber": "B5222",
+      "supplier": "Ryan - Fadel"
+    },
+    {
+      "id": "MED1551",
+      "name": "Paracetamol",
+      "genericName": "Paracetamol",
+      "category": "Antacid",
+      "dosageForm": "Injection",
+      "strength": "434mg",
+      "currentStock": 815,
+      "minStock": 103,
+      "maxStock": 1783,
+      "unitPrice": 140.61,
+      "expiryDate": "2025-12-29",
+      "batchNumber": "B4399",
+      "supplier": "Christiansen, Stark and Braun"
+    },
+    {
+      "id": "MED1552",
+      "name": "Pantoprazole",
+      "genericName": "Pantoprazole",
+      "category": "Antacid",
+      "dosageForm": "Injection",
+      "strength": "90mg",
+      "currentStock": 94,
+      "minStock": 49,
+      "maxStock": 1710,
+      "unitPrice": 114.7,
+      "expiryDate": "2027-10-10",
+      "batchNumber": "B6127",
+      "supplier": "Hills, Ledner and Goodwin"
+    },
+    {
+      "id": "MED1553",
+      "name": "Pantoprazole",
+      "genericName": "Pantoprazole",
+      "category": "Antibiotic",
+      "dosageForm": "Capsule",
+      "strength": "408mg",
+      "currentStock": 180,
+      "minStock": 42,
+      "maxStock": 997,
+      "unitPrice": 155.67,
+      "expiryDate": "2026-05-21",
+      "batchNumber": "B3254",
+      "supplier": "Bechtelar - Ziemann"
+    },
+    {
+      "id": "MED1554",
+      "name": "Cetirizine",
+      "genericName": "Cetirizine",
+      "category": "Antihistamine",
+      "dosageForm": "Injection",
+      "strength": "86mg",
+      "currentStock": 99,
+      "minStock": 186,
+      "maxStock": 1582,
+      "unitPrice": 144.4,
+      "expiryDate": "2027-10-14",
+      "batchNumber": "B8495",
+      "supplier": "Breitenberg Inc"
+    },
+    {
+      "id": "MED1555",
+      "name": "Amoxicillin",
+      "genericName": "Amoxicillin",
+      "category": "Antacid",
+      "dosageForm": "Syrup",
+      "strength": "202mg",
+      "currentStock": 526,
+      "minStock": 44,
+      "maxStock": 1487,
+      "unitPrice": 53.96,
+      "expiryDate": "2028-03-05",
+      "batchNumber": "B3608",
+      "supplier": "Russel and Sons"
+    },
+    {
+      "id": "MED1556",
+      "name": "Pantoprazole",
+      "genericName": "Pantoprazole",
+      "category": "Analgesic",
+      "dosageForm": "Drops",
+      "strength": "378mg",
+      "currentStock": 166,
+      "minStock": 70,
+      "maxStock": 748,
+      "unitPrice": 164.26,
+      "expiryDate": "2027-02-11",
+      "batchNumber": "B5140",
+      "supplier": "Hauck, MacGyver and Fay"
+    },
+    {
+      "id": "MED1557",
+      "name": "Paracetamol",
+      "genericName": "Paracetamol",
+      "category": "Antacid",
+      "dosageForm": "Injection",
+      "strength": "56mg",
+      "currentStock": 521,
+      "minStock": 190,
+      "maxStock": 1716,
+      "unitPrice": 76.06,
+      "expiryDate": "2026-08-25",
+      "batchNumber": "B5913",
+      "supplier": "Botsford LLC"
+    },
+    {
+      "id": "MED1558",
+      "name": "Azithromycin",
+      "genericName": "Azithromycin",
+      "category": "Antidiabetic",
+      "dosageForm": "Tablet",
+      "strength": "484mg",
+      "currentStock": 582,
+      "minStock": 170,
+      "maxStock": 1713,
+      "unitPrice": 186.61,
+      "expiryDate": "2027-02-21",
+      "batchNumber": "B9200",
+      "supplier": "Pfannerstill Group"
+    },
+    {
+      "id": "MED1559",
+      "name": "Metformin",
+      "genericName": "Metformin",
+      "category": "Antacid",
+      "dosageForm": "Cream",
+      "strength": "81mg",
+      "currentStock": 538,
+      "minStock": 139,
+      "maxStock": 1698,
+      "unitPrice": 57.38,
+      "expiryDate": "2026-09-16",
+      "batchNumber": "B1323",
+      "supplier": "Bayer - Bradtke"
+    },
+    {
+      "id": "MED1560",
+      "name": "Metformin",
+      "genericName": "Metformin",
+      "category": "Antibiotic",
+      "dosageForm": "Syrup",
+      "strength": "335mg",
+      "currentStock": 711,
+      "minStock": 105,
+      "maxStock": 584,
+      "unitPrice": 160.33,
+      "expiryDate": "2027-01-10",
+      "batchNumber": "B5431",
+      "supplier": "Sawayn, Berge and Kessler"
+    },
+    {
+      "id": "MED1561",
+      "name": "Metformin",
+      "genericName": "Metformin",
+      "category": "Antihistamine",
+      "dosageForm": "Tablet",
+      "strength": "60mg",
+      "currentStock": 639,
+      "minStock": 112,
+      "maxStock": 869,
+      "unitPrice": 110.95,
+      "expiryDate": "2027-03-02",
+      "batchNumber": "B1683",
+      "supplier": "Mitchell and Sons"
+    },
+    {
+      "id": "MED1562",
+      "name": "Amoxicillin",
+      "genericName": "Amoxicillin",
+      "category": "Antihistamine",
+      "dosageForm": "Tablet",
+      "strength": "318mg",
+      "currentStock": 829,
+      "minStock": 139,
+      "maxStock": 1895,
+      "unitPrice": 67.9,
+      "expiryDate": "2027-12-29",
+      "batchNumber": "B2981",
+      "supplier": "Nikolaus Group"
+    },
+    {
+      "id": "MED1563",
+      "name": "Paracetamol",
+      "genericName": "Paracetamol",
+      "category": "Analgesic",
+      "dosageForm": "Syrup",
+      "strength": "494mg",
+      "currentStock": 765,
+      "minStock": 53,
+      "maxStock": 1592,
+      "unitPrice": 111.19,
+      "expiryDate": "2026-08-25",
+      "batchNumber": "B9794",
+      "supplier": "Jaskolski, Keeling and Streich"
+    },
+    {
+      "id": "MED1564",
+      "name": "Pantoprazole",
+      "genericName": "Pantoprazole",
+      "category": "Antibiotic",
+      "dosageForm": "Drops",
+      "strength": "155mg",
+      "currentStock": 652,
+      "minStock": 117,
+      "maxStock": 1198,
+      "unitPrice": 153.58,
+      "expiryDate": "2028-04-18",
+      "batchNumber": "B9955",
+      "supplier": "Terry, Schaden and Conn"
+    },
+    {
+      "id": "MED1565",
+      "name": "Cetirizine",
+      "genericName": "Cetirizine",
+      "category": "Antacid",
+      "dosageForm": "Syrup",
+      "strength": "459mg",
+      "currentStock": 907,
+      "minStock": 46,
+      "maxStock": 683,
+      "unitPrice": 138.9,
+      "expiryDate": "2027-01-17",
+      "batchNumber": "B8469",
+      "supplier": "Friesen - Bayer"
+    },
+    {
+      "id": "MED1566",
+      "name": "Amoxicillin",
+      "genericName": "Amoxicillin",
+      "category": "Antibiotic",
+      "dosageForm": "Capsule",
+      "strength": "36mg",
+      "currentStock": 177,
+      "minStock": 108,
+      "maxStock": 1683,
+      "unitPrice": 188.55,
+      "expiryDate": "2027-01-11",
+      "batchNumber": "B1027",
+      "supplier": "Buckridge Inc"
+    },
+    {
+      "id": "MED1567",
+      "name": "Cetirizine",
+      "genericName": "Cetirizine",
+      "category": "Antidiabetic",
+      "dosageForm": "Cream",
+      "strength": "381mg",
+      "currentStock": 987,
+      "minStock": 172,
+      "maxStock": 1245,
+      "unitPrice": 193.9,
+      "expiryDate": "2026-01-08",
+      "batchNumber": "B7667",
+      "supplier": "Schimmel LLC"
+    },
+    {
+      "id": "MED1568",
+      "name": "Metformin",
+      "genericName": "Metformin",
+      "category": "Antibiotic",
+      "dosageForm": "Syrup",
+      "strength": "172mg",
+      "currentStock": 13,
+      "minStock": 51,
+      "maxStock": 283,
+      "unitPrice": 182.89,
+      "expiryDate": "2027-11-11",
+      "batchNumber": "B9138",
+      "supplier": "Olson, Lindgren and Dickinson"
+    },
+    {
+      "id": "MED1569",
+      "name": "Pantoprazole",
+      "genericName": "Pantoprazole",
+      "category": "Antidiabetic",
+      "dosageForm": "Tablet",
+      "strength": "75mg",
+      "currentStock": 648,
+      "minStock": 72,
+      "maxStock": 587,
+      "unitPrice": 105.71,
+      "expiryDate": "2027-01-27",
+      "batchNumber": "B1331",
+      "supplier": "Legros, Ryan and Kulas"
+    },
+    {
+      "id": "MED1570",
+      "name": "Cetirizine",
+      "genericName": "Cetirizine",
+      "category": "Analgesic",
+      "dosageForm": "Capsule",
+      "strength": "109mg",
+      "currentStock": 850,
+      "minStock": 151,
+      "maxStock": 1549,
+      "unitPrice": 172.97,
+      "expiryDate": "2025-12-31",
+      "batchNumber": "B7715",
+      "supplier": "Stokes - Feeney"
+    },
+    {
+      "id": "MED1571",
+      "name": "Amoxicillin",
+      "genericName": "Amoxicillin",
+      "category": "Antacid",
+      "dosageForm": "Capsule",
+      "strength": "66mg",
+      "currentStock": 965,
+      "minStock": 71,
+      "maxStock": 1629,
+      "unitPrice": 15.07,
+      "expiryDate": "2026-03-08",
+      "batchNumber": "B2876",
+      "supplier": "Heaney, Kertzmann and Greenholt"
+    },
+    {
+      "id": "MED1572",
+      "name": "Amoxicillin",
+      "genericName": "Amoxicillin",
+      "category": "Analgesic",
+      "dosageForm": "Syrup",
+      "strength": "140mg",
+      "currentStock": 37,
+      "minStock": 168,
+      "maxStock": 1464,
+      "unitPrice": 39.2,
+      "expiryDate": "2026-07-07",
+      "batchNumber": "B5794",
+      "supplier": "Mills Group"
+    },
+    {
+      "id": "MED1573",
+      "name": "Metformin",
+      "genericName": "Metformin",
+      "category": "Analgesic",
+      "dosageForm": "Drops",
+      "strength": "310mg",
+      "currentStock": 584,
+      "minStock": 144,
+      "maxStock": 1811,
+      "unitPrice": 20.3,
+      "expiryDate": "2026-03-28",
+      "batchNumber": "B3032",
+      "supplier": "Schmeler - Klein"
+    },
+    {
+      "id": "MED1574",
+      "name": "Pantoprazole",
+      "genericName": "Pantoprazole",
+      "category": "Antihistamine",
+      "dosageForm": "Cream",
+      "strength": "386mg",
+      "currentStock": 368,
+      "minStock": 104,
+      "maxStock": 1804,
+      "unitPrice": 64.72,
+      "expiryDate": "2026-05-15",
+      "batchNumber": "B8551",
+      "supplier": "Koelpin, Johns and Feeney"
+    },
+    {
+      "id": "MED1575",
+      "name": "Paracetamol",
+      "genericName": "Paracetamol",
+      "category": "Antibiotic",
+      "dosageForm": "Drops",
+      "strength": "121mg",
+      "currentStock": 839,
+      "minStock": 153,
+      "maxStock": 1433,
+      "unitPrice": 160.67,
+      "expiryDate": "2026-11-01",
+      "batchNumber": "B2237",
+      "supplier": "Gorczany - Hartmann"
+    },
+    {
+      "id": "MED1576",
+      "name": "Amoxicillin",
+      "genericName": "Amoxicillin",
+      "category": "Antihistamine",
+      "dosageForm": "Injection",
+      "strength": "10mg",
+      "currentStock": 905,
+      "minStock": 175,
+      "maxStock": 317,
+      "unitPrice": 38.81,
+      "expiryDate": "2026-01-02",
+      "batchNumber": "B6017",
+      "supplier": "Vandervort - Becker"
+    },
+    {
+      "id": "MED1577",
+      "name": "Paracetamol",
+      "genericName": "Paracetamol",
+      "category": "Antibiotic",
+      "dosageForm": "Tablet",
+      "strength": "224mg",
+      "currentStock": 578,
+      "minStock": 41,
+      "maxStock": 488,
+      "unitPrice": 173.15,
+      "expiryDate": "2026-08-21",
+      "batchNumber": "B3828",
+      "supplier": "Abshire and Sons"
+    },
+    {
+      "id": "MED1578",
+      "name": "Metformin",
+      "genericName": "Metformin",
+      "category": "Antidiabetic",
+      "dosageForm": "Capsule",
+      "strength": "256mg",
+      "currentStock": 145,
+      "minStock": 49,
+      "maxStock": 2000,
+      "unitPrice": 138.19,
+      "expiryDate": "2027-01-31",
+      "batchNumber": "B9123",
+      "supplier": "Wiza - Kiehn"
+    },
+    {
+      "id": "MED1579",
+      "name": "Pantoprazole",
+      "genericName": "Pantoprazole",
+      "category": "Antihistamine",
+      "dosageForm": "Cream",
+      "strength": "352mg",
+      "currentStock": 486,
+      "minStock": 136,
+      "maxStock": 1416,
+      "unitPrice": 185.67,
+      "expiryDate": "2028-03-28",
+      "batchNumber": "B8826",
+      "supplier": "Raynor, Lebsack and Graham"
+    },
+    {
+      "id": "MED1580",
+      "name": "Paracetamol",
+      "genericName": "Paracetamol",
+      "category": "Analgesic",
+      "dosageForm": "Syrup",
+      "strength": "159mg",
+      "currentStock": 681,
+      "minStock": 87,
+      "maxStock": 602,
+      "unitPrice": 58.63,
+      "expiryDate": "2027-12-15",
+      "batchNumber": "B1691",
+      "supplier": "Auer LLC"
+    },
+    {
+      "id": "MED1581",
+      "name": "Paracetamol",
+      "genericName": "Paracetamol",
+      "category": "Antacid",
+      "dosageForm": "Syrup",
+      "strength": "84mg",
+      "currentStock": 694,
+      "minStock": 149,
+      "maxStock": 1021,
+      "unitPrice": 113.86,
+      "expiryDate": "2026-10-25",
+      "batchNumber": "B6330",
+      "supplier": "Murray - Padberg"
+    },
+    {
+      "id": "MED1582",
+      "name": "Metformin",
+      "genericName": "Metformin",
+      "category": "Antibiotic",
+      "dosageForm": "Drops",
+      "strength": "67mg",
+      "currentStock": 182,
+      "minStock": 101,
+      "maxStock": 423,
+      "unitPrice": 169.77,
+      "expiryDate": "2026-06-10",
+      "batchNumber": "B8481",
+      "supplier": "Thompson, Ondricka and Kreiger"
+    },
+    {
+      "id": "MED1583",
+      "name": "Cetirizine",
+      "genericName": "Cetirizine",
+      "category": "Antidiabetic",
+      "dosageForm": "Capsule",
+      "strength": "236mg",
+      "currentStock": 367,
+      "minStock": 176,
+      "maxStock": 1531,
+      "unitPrice": 39.88,
+      "expiryDate": "2027-12-23",
+      "batchNumber": "B1437",
+      "supplier": "Howell, Schamberger and Runte"
+    },
+    {
+      "id": "MED1584",
+      "name": "Cetirizine",
+      "genericName": "Cetirizine",
+      "category": "Antacid",
+      "dosageForm": "Tablet",
+      "strength": "282mg",
+      "currentStock": 66,
+      "minStock": 120,
+      "maxStock": 1804,
+      "unitPrice": 128.16,
+      "expiryDate": "2027-04-22",
+      "batchNumber": "B7557",
+      "supplier": "Prosacco and Sons"
+    },
+    {
+      "id": "MED1585",
+      "name": "Paracetamol",
+      "genericName": "Paracetamol",
+      "category": "Analgesic",
+      "dosageForm": "Capsule",
+      "strength": "63mg",
+      "currentStock": 895,
+      "minStock": 166,
+      "maxStock": 216,
+      "unitPrice": 193.29,
+      "expiryDate": "2026-10-03",
+      "batchNumber": "B2333",
+      "supplier": "Jast - Kohler"
+    },
+    {
+      "id": "MED1586",
+      "name": "Paracetamol",
+      "genericName": "Paracetamol",
+      "category": "Antihistamine",
+      "dosageForm": "Capsule",
+      "strength": "383mg",
+      "currentStock": 152,
+      "minStock": 162,
+      "maxStock": 1327,
+      "unitPrice": 183.02,
+      "expiryDate": "2026-05-09",
+      "batchNumber": "B9821",
+      "supplier": "Zboncak, Roberts and Johnson"
+    },
+    {
+      "id": "MED1587",
+      "name": "Azithromycin",
+      "genericName": "Azithromycin",
+      "category": "Antihistamine",
+      "dosageForm": "Drops",
+      "strength": "9mg",
+      "currentStock": 671,
+      "minStock": 178,
+      "maxStock": 1841,
+      "unitPrice": 142.14,
+      "expiryDate": "2027-04-23",
+      "batchNumber": "B4195",
+      "supplier": "Rice Inc"
+    },
+    {
+      "id": "MED1588",
+      "name": "Metformin",
+      "genericName": "Metformin",
+      "category": "Analgesic",
+      "dosageForm": "Cream",
+      "strength": "225mg",
+      "currentStock": 203,
+      "minStock": 199,
+      "maxStock": 569,
+      "unitPrice": 188.11,
+      "expiryDate": "2028-03-09",
+      "batchNumber": "B7614",
+      "supplier": "Durgan Group"
+    },
+    {
+      "id": "MED1589",
+      "name": "Azithromycin",
+      "genericName": "Azithromycin",
+      "category": "Antibiotic",
+      "dosageForm": "Tablet",
+      "strength": "52mg",
+      "currentStock": 688,
+      "minStock": 107,
+      "maxStock": 1058,
+      "unitPrice": 72.91,
+      "expiryDate": "2027-01-26",
+      "batchNumber": "B9100",
+      "supplier": "Wolf, Kirlin and Cronin"
+    },
+    {
+      "id": "MED1590",
+      "name": "Amoxicillin",
+      "genericName": "Amoxicillin",
+      "category": "Antidiabetic",
+      "dosageForm": "Syrup",
+      "strength": "481mg",
+      "currentStock": 392,
+      "minStock": 200,
+      "maxStock": 869,
+      "unitPrice": 93.83,
+      "expiryDate": "2028-02-11",
+      "batchNumber": "B4364",
+      "supplier": "Runolfsson Inc"
+    },
+    {
+      "id": "MED1591",
+      "name": "Azithromycin",
+      "genericName": "Azithromycin",
+      "category": "Antidiabetic",
+      "dosageForm": "Syrup",
+      "strength": "295mg",
+      "currentStock": 620,
+      "minStock": 101,
+      "maxStock": 1988,
+      "unitPrice": 156.57,
+      "expiryDate": "2027-12-24",
+      "batchNumber": "B4360",
+      "supplier": "Thompson LLC"
+    },
+    {
+      "id": "MED1592",
+      "name": "Azithromycin",
+      "genericName": "Azithromycin",
+      "category": "Antibiotic",
+      "dosageForm": "Tablet",
+      "strength": "349mg",
+      "currentStock": 671,
+      "minStock": 122,
+      "maxStock": 582,
+      "unitPrice": 77.95,
+      "expiryDate": "2026-07-06",
+      "batchNumber": "B6845",
+      "supplier": "Purdy Inc"
+    },
+    {
+      "id": "MED1593",
+      "name": "Cetirizine",
+      "genericName": "Cetirizine",
+      "category": "Antibiotic",
+      "dosageForm": "Injection",
+      "strength": "234mg",
+      "currentStock": 313,
+      "minStock": 11,
+      "maxStock": 1681,
+      "unitPrice": 49.12,
+      "expiryDate": "2027-04-15",
+      "batchNumber": "B4254",
+      "supplier": "Orn Inc"
+    },
+    {
+      "id": "MED1594",
+      "name": "Paracetamol",
+      "genericName": "Paracetamol",
+      "category": "Antacid",
+      "dosageForm": "Capsule",
+      "strength": "117mg",
+      "currentStock": 78,
+      "minStock": 12,
+      "maxStock": 861,
+      "unitPrice": 123.64,
+      "expiryDate": "2027-04-04",
+      "batchNumber": "B7002",
+      "supplier": "Ziemann, Johnston and King"
+    },
+    {
+      "id": "MED1595",
+      "name": "Azithromycin",
+      "genericName": "Azithromycin",
+      "category": "Antidiabetic",
+      "dosageForm": "Capsule",
+      "strength": "65mg",
+      "currentStock": 218,
+      "minStock": 167,
+      "maxStock": 516,
+      "unitPrice": 177.93,
+      "expiryDate": "2027-05-13",
+      "batchNumber": "B6443",
+      "supplier": "Abbott and Sons"
+    },
+    {
+      "id": "MED1596",
+      "name": "Pantoprazole",
+      "genericName": "Pantoprazole",
+      "category": "Antihistamine",
+      "dosageForm": "Injection",
+      "strength": "404mg",
+      "currentStock": 684,
+      "minStock": 107,
+      "maxStock": 1575,
+      "unitPrice": 117.62,
+      "expiryDate": "2027-10-19",
+      "batchNumber": "B6259",
+      "supplier": "Barrows - Shields"
+    },
+    {
+      "id": "MED1597",
+      "name": "Paracetamol",
+      "genericName": "Paracetamol",
+      "category": "Antidiabetic",
+      "dosageForm": "Injection",
+      "strength": "133mg",
+      "currentStock": 381,
+      "minStock": 29,
+      "maxStock": 1922,
+      "unitPrice": 160.61,
+      "expiryDate": "2026-05-23",
+      "batchNumber": "B9515",
+      "supplier": "Stamm - Stokes"
+    },
+    {
+      "id": "MED1598",
+      "name": "Metformin",
+      "genericName": "Metformin",
+      "category": "Antacid",
+      "dosageForm": "Drops",
+      "strength": "360mg",
+      "currentStock": 701,
+      "minStock": 151,
+      "maxStock": 319,
+      "unitPrice": 112.83,
+      "expiryDate": "2027-08-29",
+      "batchNumber": "B9436",
+      "supplier": "Paucek, Langosh and O'Connell"
+    },
+    {
+      "id": "MED1599",
+      "name": "Cetirizine",
+      "genericName": "Cetirizine",
+      "category": "Antacid",
+      "dosageForm": "Cream",
+      "strength": "491mg",
+      "currentStock": 209,
+      "minStock": 102,
+      "maxStock": 476,
+      "unitPrice": 47.34,
+      "expiryDate": "2027-08-20",
+      "batchNumber": "B2927",
+      "supplier": "Littel LLC"
+    },
+    {
+      "id": "MED1600",
+      "name": "Pantoprazole",
+      "genericName": "Pantoprazole",
+      "category": "Antihistamine",
+      "dosageForm": "Syrup",
+      "strength": "16mg",
+      "currentStock": 295,
+      "minStock": 123,
+      "maxStock": 256,
+      "unitPrice": 52.29,
+      "expiryDate": "2028-02-08",
+      "batchNumber": "B7707",
+      "supplier": "Gutkowski - Rolfson"
+    },
+    {
+      "id": "MED1601",
+      "name": "Paracetamol",
+      "genericName": "Paracetamol",
+      "category": "Antacid",
+      "dosageForm": "Cream",
+      "strength": "14mg",
+      "currentStock": 735,
+      "minStock": 107,
+      "maxStock": 1356,
+      "unitPrice": 155.74,
+      "expiryDate": "2027-06-20",
+      "batchNumber": "B5113",
+      "supplier": "Jerde, Cartwright and Murphy"
+    },
+    {
+      "id": "MED1602",
+      "name": "Pantoprazole",
+      "genericName": "Pantoprazole",
+      "category": "Analgesic",
+      "dosageForm": "Capsule",
+      "strength": "103mg",
+      "currentStock": 73,
+      "minStock": 71,
+      "maxStock": 730,
+      "unitPrice": 93.81,
+      "expiryDate": "2028-01-27",
+      "batchNumber": "B5735",
+      "supplier": "Pfannerstill - West"
+    },
+    {
+      "id": "MED1603",
+      "name": "Pantoprazole",
+      "genericName": "Pantoprazole",
+      "category": "Antihistamine",
+      "dosageForm": "Injection",
+      "strength": "169mg",
+      "currentStock": 391,
+      "minStock": 124,
+      "maxStock": 872,
+      "unitPrice": 75.4,
+      "expiryDate": "2026-02-15",
+      "batchNumber": "B3046",
+      "supplier": "Littel LLC"
+    },
+    {
+      "id": "MED1604",
+      "name": "Amoxicillin",
+      "genericName": "Amoxicillin",
+      "category": "Antihistamine",
+      "dosageForm": "Tablet",
+      "strength": "459mg",
+      "currentStock": 53,
+      "minStock": 185,
+      "maxStock": 1945,
+      "unitPrice": 21.23,
+      "expiryDate": "2027-10-26",
+      "batchNumber": "B5549",
+      "supplier": "Keebler, Pagac and Kuhn"
+    },
+    {
+      "id": "MED1605",
+      "name": "Metformin",
+      "genericName": "Metformin",
+      "category": "Antidiabetic",
+      "dosageForm": "Tablet",
+      "strength": "227mg",
+      "currentStock": 821,
+      "minStock": 41,
+      "maxStock": 1699,
+      "unitPrice": 43.03,
+      "expiryDate": "2028-01-28",
+      "batchNumber": "B3256",
+      "supplier": "Mosciski and Sons"
+    },
+    {
+      "id": "MED1606",
+      "name": "Pantoprazole",
+      "genericName": "Pantoprazole",
+      "category": "Antihistamine",
+      "dosageForm": "Tablet",
+      "strength": "249mg",
+      "currentStock": 470,
+      "minStock": 63,
+      "maxStock": 379,
+      "unitPrice": 132.79,
+      "expiryDate": "2027-02-08",
+      "batchNumber": "B6473",
+      "supplier": "Streich Group"
+    },
+    {
+      "id": "MED1607",
+      "name": "Amoxicillin",
+      "genericName": "Amoxicillin",
+      "category": "Antacid",
+      "dosageForm": "Injection",
+      "strength": "381mg",
+      "currentStock": 557,
+      "minStock": 70,
+      "maxStock": 1473,
+      "unitPrice": 174.66,
+      "expiryDate": "2028-04-14",
+      "batchNumber": "B4028",
+      "supplier": "Bradtke Group"
+    },
+    {
+      "id": "MED1608",
+      "name": "Azithromycin",
+      "genericName": "Azithromycin",
+      "category": "Antibiotic",
+      "dosageForm": "Tablet",
+      "strength": "119mg",
+      "currentStock": 29,
+      "minStock": 170,
+      "maxStock": 1998,
+      "unitPrice": 177.48,
+      "expiryDate": "2026-12-05",
+      "batchNumber": "B9562",
+      "supplier": "Mills Inc"
+    },
+    {
+      "id": "MED1609",
+      "name": "Pantoprazole",
+      "genericName": "Pantoprazole",
+      "category": "Antacid",
+      "dosageForm": "Drops",
+      "strength": "448mg",
+      "currentStock": 700,
+      "minStock": 72,
+      "maxStock": 1169,
+      "unitPrice": 78.49,
+      "expiryDate": "2026-05-26",
+      "batchNumber": "B8606",
+      "supplier": "Huel - Bruen"
+    },
+    {
+      "id": "MED1610",
+      "name": "Pantoprazole",
+      "genericName": "Pantoprazole",
+      "category": "Antihistamine",
+      "dosageForm": "Capsule",
+      "strength": "461mg",
+      "currentStock": 270,
+      "minStock": 19,
+      "maxStock": 1053,
+      "unitPrice": 179.11,
+      "expiryDate": "2027-04-18",
+      "batchNumber": "B6139",
+      "supplier": "Lindgren, Berge and Casper"
+    },
+    {
+      "id": "MED1611",
+      "name": "Cetirizine",
+      "genericName": "Cetirizine",
+      "category": "Antihistamine",
+      "dosageForm": "Syrup",
+      "strength": "384mg",
+      "currentStock": 54,
+      "minStock": 139,
+      "maxStock": 340,
+      "unitPrice": 13.57,
+      "expiryDate": "2026-07-11",
+      "batchNumber": "B1973",
+      "supplier": "Watsica - Smith"
+    },
+    {
+      "id": "MED1612",
+      "name": "Metformin",
+      "genericName": "Metformin",
+      "category": "Antibiotic",
+      "dosageForm": "Tablet",
+      "strength": "99mg",
+      "currentStock": 311,
+      "minStock": 182,
+      "maxStock": 1950,
+      "unitPrice": 78.09,
+      "expiryDate": "2027-10-22",
+      "batchNumber": "B5840",
+      "supplier": "Olson, Bruen and McClure"
+    },
+    {
+      "id": "MED1613",
+      "name": "Amoxicillin",
+      "genericName": "Amoxicillin",
+      "category": "Antacid",
+      "dosageForm": "Injection",
+      "strength": "382mg",
+      "currentStock": 689,
+      "minStock": 118,
+      "maxStock": 479,
+      "unitPrice": 123.73,
+      "expiryDate": "2027-03-12",
+      "batchNumber": "B2797",
+      "supplier": "Cummings, Torp and Hickle"
+    },
+    {
+      "id": "MED1614",
+      "name": "Paracetamol",
+      "genericName": "Paracetamol",
+      "category": "Antihistamine",
+      "dosageForm": "Capsule",
+      "strength": "387mg",
+      "currentStock": 827,
+      "minStock": 169,
+      "maxStock": 361,
+      "unitPrice": 48.77,
+      "expiryDate": "2027-07-30",
+      "batchNumber": "B3203",
+      "supplier": "Gorczany and Sons"
+    },
+    {
+      "id": "MED1615",
+      "name": "Paracetamol",
+      "genericName": "Paracetamol",
+      "category": "Antihistamine",
+      "dosageForm": "Tablet",
+      "strength": "34mg",
+      "currentStock": 988,
+      "minStock": 74,
+      "maxStock": 249,
+      "unitPrice": 181.52,
+      "expiryDate": "2027-05-17",
+      "batchNumber": "B9941",
+      "supplier": "Fisher - Kuvalis"
+    },
+    {
+      "id": "MED1616",
+      "name": "Pantoprazole",
+      "genericName": "Pantoprazole",
+      "category": "Analgesic",
+      "dosageForm": "Drops",
+      "strength": "298mg",
+      "currentStock": 46,
+      "minStock": 189,
+      "maxStock": 1811,
+      "unitPrice": 63.8,
+      "expiryDate": "2026-05-08",
+      "batchNumber": "B9549",
+      "supplier": "Hirthe LLC"
+    },
+    {
+      "id": "MED1617",
+      "name": "Amoxicillin",
+      "genericName": "Amoxicillin",
+      "category": "Antibiotic",
+      "dosageForm": "Injection",
+      "strength": "84mg",
+      "currentStock": 668,
+      "minStock": 50,
+      "maxStock": 1518,
+      "unitPrice": 25.07,
+      "expiryDate": "2027-06-17",
+      "batchNumber": "B2706",
+      "supplier": "Rodriguez LLC"
+    },
+    {
+      "id": "MED1618",
+      "name": "Pantoprazole",
+      "genericName": "Pantoprazole",
+      "category": "Antibiotic",
+      "dosageForm": "Tablet",
+      "strength": "470mg",
+      "currentStock": 891,
+      "minStock": 190,
+      "maxStock": 1956,
+      "unitPrice": 133.22,
+      "expiryDate": "2027-01-30",
+      "batchNumber": "B9764",
+      "supplier": "Rolfson - Schumm"
+    },
+    {
+      "id": "MED1619",
+      "name": "Metformin",
+      "genericName": "Metformin",
+      "category": "Antihistamine",
+      "dosageForm": "Capsule",
+      "strength": "356mg",
+      "currentStock": 855,
+      "minStock": 35,
+      "maxStock": 600,
+      "unitPrice": 118.11,
+      "expiryDate": "2026-08-14",
+      "batchNumber": "B3018",
+      "supplier": "Homenick - Heidenreich"
+    },
+    {
+      "id": "MED1620",
+      "name": "Pantoprazole",
+      "genericName": "Pantoprazole",
+      "category": "Antihistamine",
+      "dosageForm": "Capsule",
+      "strength": "357mg",
+      "currentStock": 601,
+      "minStock": 190,
+      "maxStock": 542,
+      "unitPrice": 37.86,
+      "expiryDate": "2026-03-23",
+      "batchNumber": "B8565",
+      "supplier": "Hessel, Goodwin and Mills"
+    },
+    {
+      "id": "MED1621",
+      "name": "Metformin",
+      "genericName": "Metformin",
+      "category": "Antihistamine",
+      "dosageForm": "Tablet",
+      "strength": "229mg",
+      "currentStock": 811,
+      "minStock": 87,
+      "maxStock": 1092,
+      "unitPrice": 167.08,
+      "expiryDate": "2026-05-15",
+      "batchNumber": "B2805",
+      "supplier": "Kling and Sons"
+    },
+    {
+      "id": "MED1622",
+      "name": "Azithromycin",
+      "genericName": "Azithromycin",
+      "category": "Antibiotic",
+      "dosageForm": "Injection",
+      "strength": "309mg",
+      "currentStock": 654,
+      "minStock": 72,
+      "maxStock": 1009,
+      "unitPrice": 136.92,
+      "expiryDate": "2026-09-10",
+      "batchNumber": "B1950",
+      "supplier": "Bartoletti and Sons"
+    },
+    {
+      "id": "MED1623",
+      "name": "Azithromycin",
+      "genericName": "Azithromycin",
+      "category": "Antacid",
+      "dosageForm": "Injection",
+      "strength": "12mg",
+      "currentStock": 116,
+      "minStock": 71,
+      "maxStock": 705,
+      "unitPrice": 191.83,
+      "expiryDate": "2026-06-19",
+      "batchNumber": "B2009",
+      "supplier": "Franey Group"
+    },
+    {
+      "id": "MED1624",
+      "name": "Azithromycin",
+      "genericName": "Azithromycin",
+      "category": "Antibiotic",
+      "dosageForm": "Syrup",
+      "strength": "196mg",
+      "currentStock": 254,
+      "minStock": 15,
+      "maxStock": 906,
+      "unitPrice": 160.16,
+      "expiryDate": "2027-01-18",
+      "batchNumber": "B6806",
+      "supplier": "Kiehn LLC"
+    },
+    {
+      "id": "MED1625",
+      "name": "Metformin",
+      "genericName": "Metformin",
+      "category": "Antidiabetic",
+      "dosageForm": "Drops",
+      "strength": "428mg",
+      "currentStock": 38,
+      "minStock": 18,
+      "maxStock": 670,
+      "unitPrice": 82.61,
+      "expiryDate": "2026-10-25",
+      "batchNumber": "B3973",
+      "supplier": "McDermott - Nitzsche"
+    }
+  ],
+  "prescriptions": [
+    {
+      "id": "RX1626",
+      "patientName": "Isha Gupta",
+      "patientId": "p1096",
+      "doctorName": "Dr. Kavya Patel",
+      "medications": [
+        {
+          "medicationId": "MED1551",
+          "medicationName": "Paracetamol",
+          "dosage": "1 tablet",
+          "frequency": "Once daily",
+          "duration": "13 days",
+          "quantity": 1
+        }
+      ],
+      "status": "Pending",
+      "prescribedDate": "2025-11-15",
+      "dispensedDate": "2025-11-21",
+      "totalAmount": 20.44
+    },
+    {
+      "id": "RX1627",
+      "patientName": "Rahul Banerjee",
+      "patientId": "p1041",
+      "doctorName": "Dr. Rahul Reddy",
+      "medications": [
+        {
+          "medicationId": "MED1625",
+          "medicationName": "Metformin",
+          "dosage": "1 tablet",
+          "frequency": "Twice daily",
+          "duration": "14 days",
+          "quantity": 11
+        },
+        {
+          "medicationId": "MED1594",
+          "medicationName": "Paracetamol",
+          "dosage": "1 tablet",
+          "frequency": "Twice daily",
+          "duration": "8 days",
+          "quantity": 5
+        }
+      ],
+      "status": "Pending",
+      "prescribedDate": "2025-11-05",
+      "totalAmount": 491.77
+    },
+    {
+      "id": "RX1628",
+      "patientName": "Kavya Krishnan",
+      "patientId": "p1126",
+      "doctorName": "Dr. Amit Chopra",
+      "medications": [
+        {
+          "medicationId": "MED1596",
+          "medicationName": "Pantoprazole",
+          "dosage": "1 tablet",
+          "frequency": "Thrice daily",
+          "duration": "6 days",
+          "quantity": 13
+        }
+      ],
+      "status": "Dispensed",
+      "prescribedDate": "2025-10-30",
+      "totalAmount": 305.99
+    },
+    {
+      "id": "RX1629",
+      "patientName": "Rohit Ghosh",
+      "patientId": "p1068",
+      "doctorName": "Dr. Rohan Mehta",
+      "medications": [
+        {
+          "medicationId": "MED1622",
+          "medicationName": "Azithromycin",
+          "dosage": "1 capsule",
+          "frequency": "Thrice daily",
+          "duration": "3 days",
+          "quantity": 13
+        },
+        {
+          "medicationId": "MED1617",
+          "medicationName": "Amoxicillin",
+          "dosage": "2 capsule",
+          "frequency": "Twice daily",
+          "duration": "13 days",
+          "quantity": 5
+        }
+      ],
+      "status": "Cancelled",
+      "prescribedDate": "2025-11-06",
+      "totalAmount": 381.81
+    },
+    {
+      "id": "RX1630",
+      "patientName": "Neha Malhotra",
+      "patientId": "p1099",
+      "doctorName": "Dr. Kavya Malhotra",
+      "medications": [
+        {
+          "medicationId": "MED1602",
+          "medicationName": "Pantoprazole",
+          "dosage": "2 tablet",
+          "frequency": "Thrice daily",
+          "duration": "7 days",
+          "quantity": 16
+        },
+        {
+          "medicationId": "MED1621",
+          "medicationName": "Metformin",
+          "dosage": "1 capsule",
+          "frequency": "Twice daily",
+          "duration": "3 days",
+          "quantity": 1
+        }
+      ],
+      "status": "Partially Dispensed",
+      "prescribedDate": "2025-11-22",
+      "totalAmount": 584.58
+    },
+    {
+      "id": "RX1631",
+      "patientName": "Rahul Banerjee",
+      "patientId": "p1149",
+      "doctorName": "Dr. Kabir Patel",
+      "medications": [
+        {
+          "medicationId": "MED1596",
+          "medicationName": "Pantoprazole",
+          "dosage": "1 tablet",
+          "frequency": "Thrice daily",
+          "duration": "3 days",
+          "quantity": 9
+        }
+      ],
+      "status": "Cancelled",
+      "prescribedDate": "2025-11-12",
+      "totalAmount": 406.08
+    },
+    {
+      "id": "RX1632",
+      "patientName": "Riya Krishnan",
+      "patientId": "p1080",
+      "doctorName": "Dr. Aadhya Menon",
+      "medications": [
+        {
+          "medicationId": "MED1608",
+          "medicationName": "Azithromycin",
+          "dosage": "2 capsule",
+          "frequency": "Thrice daily",
+          "duration": "5 days",
+          "quantity": 16
+        }
+      ],
+      "status": "Pending",
+      "prescribedDate": "2025-11-19",
+      "totalAmount": 353.05
+    },
+    {
+      "id": "RX1633",
+      "patientName": "Pooja Chopra",
+      "patientId": "p1078",
+      "doctorName": "Dr. Rohit Menon",
+      "medications": [
+        {
+          "medicationId": "MED1593",
+          "medicationName": "Cetirizine",
+          "dosage": "2 capsule",
+          "frequency": "Twice daily",
+          "duration": "14 days",
+          "quantity": 6
+        },
+        {
+          "medicationId": "MED1596",
+          "medicationName": "Pantoprazole",
+          "dosage": "1 tablet",
+          "frequency": "Twice daily",
+          "duration": "3 days",
+          "quantity": 4
+        },
+        {
+          "medicationId": "MED1587",
+          "medicationName": "Azithromycin",
+          "dosage": "1 tablet",
+          "frequency": "Thrice daily",
+          "duration": "4 days",
+          "quantity": 3
+        },
+        {
+          "medicationId": "MED1569",
+          "medicationName": "Pantoprazole",
+          "dosage": "2 tablet",
+          "frequency": "Twice daily",
+          "duration": "5 days",
+          "quantity": 20
+        }
+      ],
+      "status": "Partially Dispensed",
+      "prescribedDate": "2025-11-23",
+      "dispensedDate": "2025-11-14",
+      "totalAmount": 1311.74
+    },
+    {
+      "id": "RX1634",
+      "patientName": "Pooja Krishnan",
+      "patientId": "p1043",
+      "doctorName": "Dr. Karan Krishnan",
+      "medications": [
+        {
+          "medicationId": "MED1587",
+          "medicationName": "Azithromycin",
+          "dosage": "2 tablet",
+          "frequency": "Twice daily",
+          "duration": "6 days",
+          "quantity": 17
+        },
+        {
+          "medicationId": "MED1553",
+          "medicationName": "Pantoprazole",
+          "dosage": "2 capsule",
+          "frequency": "Thrice daily",
+          "duration": "9 days",
+          "quantity": 19
+        },
+        {
+          "medicationId": "MED1555",
+          "medicationName": "Amoxicillin",
+          "dosage": "1 capsule",
+          "frequency": "Thrice daily",
+          "duration": "13 days",
+          "quantity": 1
+        }
+      ],
+      "status": "Dispensed",
+      "prescribedDate": "2025-10-25",
+      "dispensedDate": "2025-11-13",
+      "totalAmount": 981.93
+    },
+    {
+      "id": "RX1635",
+      "patientName": "Rahul Iyer",
+      "patientId": "p1075",
+      "doctorName": "Dr. Amit Chopra",
+      "medications": [
+        {
+          "medicationId": "MED1585",
+          "medicationName": "Paracetamol",
+          "dosage": "2 capsule",
+          "frequency": "Once daily",
+          "duration": "12 days",
+          "quantity": 20
+        },
+        {
+          "medicationId": "MED1604",
+          "medicationName": "Amoxicillin",
+          "dosage": "1 tablet",
+          "frequency": "Once daily",
+          "duration": "3 days",
+          "quantity": 18
+        },
+        {
+          "medicationId": "MED1613",
+          "medicationName": "Amoxicillin",
+          "dosage": "1 tablet",
+          "frequency": "Thrice daily",
+          "duration": "13 days",
+          "quantity": 10
+        },
+        {
+          "medicationId": "MED1550",
+          "medicationName": "Cetirizine",
+          "dosage": "1 capsule",
+          "frequency": "Once daily",
+          "duration": "14 days",
+          "quantity": 15
+        }
+      ],
+      "status": "Pending",
+      "prescribedDate": "2025-10-29",
+      "dispensedDate": "2025-11-16",
+      "totalAmount": 2152.02
+    },
+    {
+      "id": "RX1636",
+      "patientName": "Meera Ghosh",
+      "patientId": "p1110",
+      "doctorName": "Dr. Kabir Patel",
+      "medications": [
+        {
+          "medicationId": "MED1577",
+          "medicationName": "Paracetamol",
+          "dosage": "1 tablet",
+          "frequency": "Twice daily",
+          "duration": "6 days",
+          "quantity": 14
+        }
+      ],
+      "status": "Dispensed",
+      "prescribedDate": "2025-11-15",
+      "totalAmount": 343.32
+    },
+    {
+      "id": "RX1637",
+      "patientName": "Meera Reddy",
+      "patientId": "p1044",
+      "doctorName": "Dr. Karan Krishnan",
+      "medications": [
+        {
+          "medicationId": "MED1562",
+          "medicationName": "Amoxicillin",
+          "dosage": "2 capsule",
+          "frequency": "Once daily",
+          "duration": "5 days",
+          "quantity": 3
+        },
+        {
+          "medicationId": "MED1625",
+          "medicationName": "Metformin",
+          "dosage": "1 capsule",
+          "frequency": "Twice daily",
+          "duration": "10 days",
+          "quantity": 11
+        },
+        {
+          "medicationId": "MED1595",
+          "medicationName": "Azithromycin",
+          "dosage": "1 capsule",
+          "frequency": "Thrice daily",
+          "duration": "6 days",
+          "quantity": 1
+        },
+        {
+          "medicationId": "MED1599",
+          "medicationName": "Cetirizine",
+          "dosage": "2 tablet",
+          "frequency": "Thrice daily",
+          "duration": "7 days",
+          "quantity": 15
+        }
+      ],
+      "status": "Partially Dispensed",
+      "prescribedDate": "2025-11-22",
+      "totalAmount": 1156.21
+    },
+    {
+      "id": "RX1638",
+      "patientName": "Amit Joshi",
+      "patientId": "p1094",
+      "doctorName": "Dr. Rohan Nair",
+      "medications": [
+        {
+          "medicationId": "MED1606",
+          "medicationName": "Pantoprazole",
+          "dosage": "2 capsule",
+          "frequency": "Once daily",
+          "duration": "12 days",
+          "quantity": 6
+        },
+        {
+          "medicationId": "MED1553",
+          "medicationName": "Pantoprazole",
+          "dosage": "2 tablet",
+          "frequency": "Thrice daily",
+          "duration": "11 days",
+          "quantity": 19
+        }
+      ],
+      "status": "Cancelled",
+      "prescribedDate": "2025-10-29",
+      "totalAmount": 399.26
+    },
+    {
+      "id": "RX1639",
+      "patientName": "Riya Nair",
+      "patientId": "p1111",
+      "doctorName": "Dr. Ananya Gupta",
+      "medications": [
+        {
+          "medicationId": "MED1604",
+          "medicationName": "Amoxicillin",
+          "dosage": "2 tablet",
+          "frequency": "Once daily",
+          "duration": "12 days",
+          "quantity": 7
+        },
+        {
+          "medicationId": "MED1558",
+          "medicationName": "Azithromycin",
+          "dosage": "1 tablet",
+          "frequency": "Twice daily",
+          "duration": "5 days",
+          "quantity": 20
+        }
+      ],
+      "status": "Dispensed",
+      "prescribedDate": "2025-10-25",
+      "totalAmount": 1032.49
+    },
+    {
+      "id": "RX1640",
+      "patientName": "Amit Bose",
+      "patientId": "p1050",
+      "doctorName": "Dr. Amit Chopra",
+      "medications": [
+        {
+          "medicationId": "MED1617",
+          "medicationName": "Amoxicillin",
+          "dosage": "2 capsule",
+          "frequency": "Thrice daily",
+          "duration": "5 days",
+          "quantity": 10
+        },
+        {
+          "medicationId": "MED1559",
+          "medicationName": "Metformin",
+          "dosage": "2 capsule",
+          "frequency": "Twice daily",
+          "duration": "14 days",
+          "quantity": 2
+        },
+        {
+          "medicationId": "MED1598",
+          "medicationName": "Metformin",
+          "dosage": "1 tablet",
+          "frequency": "Once daily",
+          "duration": "9 days",
+          "quantity": 17
+        },
+        {
+          "medicationId": "MED1582",
+          "medicationName": "Metformin",
+          "dosage": "2 capsule",
+          "frequency": "Thrice daily",
+          "duration": "9 days",
+          "quantity": 3
+        }
+      ],
+      "status": "Dispensed",
+      "prescribedDate": "2025-10-27",
+      "totalAmount": 1163.81
+    },
+    {
+      "id": "RX1641",
+      "patientName": "Riya Nair",
+      "patientId": "p1036",
+      "doctorName": "Dr. Rahul Reddy",
+      "medications": [
+        {
+          "medicationId": "MED1565",
+          "medicationName": "Cetirizine",
+          "dosage": "2 capsule",
+          "frequency": "Once daily",
+          "duration": "8 days",
+          "quantity": 17
+        },
+        {
+          "medicationId": "MED1613",
+          "medicationName": "Amoxicillin",
+          "dosage": "2 tablet",
+          "frequency": "Twice daily",
+          "duration": "13 days",
+          "quantity": 13
+        },
+        {
+          "medicationId": "MED1590",
+          "medicationName": "Amoxicillin",
+          "dosage": "1 capsule",
+          "frequency": "Twice daily",
+          "duration": "14 days",
+          "quantity": 1
+        },
+        {
+          "medicationId": "MED1566",
+          "medicationName": "Amoxicillin",
+          "dosage": "1 tablet",
+          "frequency": "Thrice daily",
+          "duration": "10 days",
+          "quantity": 1
+        }
+      ],
+      "status": "Cancelled",
+      "prescribedDate": "2025-10-30",
+      "totalAmount": 500.46
+    },
+    {
+      "id": "RX1642",
+      "patientName": "Arnav Nair",
+      "patientId": "p1036",
+      "doctorName": "Dr. Rohan Nair",
+      "medications": [
+        {
+          "medicationId": "MED1594",
+          "medicationName": "Paracetamol",
+          "dosage": "2 tablet",
+          "frequency": "Thrice daily",
+          "duration": "11 days",
+          "quantity": 13
+        },
+        {
+          "medicationId": "MED1554",
+          "medicationName": "Cetirizine",
+          "dosage": "2 capsule",
+          "frequency": "Thrice daily",
+          "duration": "8 days",
+          "quantity": 2
+        },
+        {
+          "medicationId": "MED1565",
+          "medicationName": "Cetirizine",
+          "dosage": "2 tablet",
+          "frequency": "Thrice daily",
+          "duration": "13 days",
+          "quantity": 5
+        }
+      ],
+      "status": "Pending",
+      "prescribedDate": "2025-11-10",
+      "totalAmount": 448.6
+    },
+    {
+      "id": "RX1643",
+      "patientName": "Arjun Ghosh",
+      "patientId": "p1033",
+      "doctorName": "Dr. Kavya Chopra",
+      "medications": [
+        {
+          "medicationId": "MED1582",
+          "medicationName": "Metformin",
+          "dosage": "1 capsule",
+          "frequency": "Twice daily",
+          "duration": "5 days",
+          "quantity": 19
+        },
+        {
+          "medicationId": "MED1546",
+          "medicationName": "Azithromycin",
+          "dosage": "2 capsule",
+          "frequency": "Once daily",
+          "duration": "13 days",
+          "quantity": 7
+        }
+      ],
+      "status": "Partially Dispensed",
+      "prescribedDate": "2025-11-15",
+      "totalAmount": 1096.28
+    },
+    {
+      "id": "RX1644",
+      "patientName": "Arjun Banerjee",
+      "patientId": "p1126",
+      "doctorName": "Dr. Rahul Krishnan",
+      "medications": [
+        {
+          "medicationId": "MED1568",
+          "medicationName": "Metformin",
+          "dosage": "1 capsule",
+          "frequency": "Thrice daily",
+          "duration": "10 days",
+          "quantity": 17
+        },
+        {
+          "medicationId": "MED1607",
+          "medicationName": "Amoxicillin",
+          "dosage": "2 tablet",
+          "frequency": "Once daily",
+          "duration": "4 days",
+          "quantity": 20
+        },
+        {
+          "medicationId": "MED1598",
+          "medicationName": "Metformin",
+          "dosage": "2 capsule",
+          "frequency": "Twice daily",
+          "duration": "12 days",
+          "quantity": 14
+        },
+        {
+          "medicationId": "MED1605",
+          "medicationName": "Metformin",
+          "dosage": "2 capsule",
+          "frequency": "Thrice daily",
+          "duration": "5 days",
+          "quantity": 13
+        }
+      ],
+      "status": "Partially Dispensed",
+      "prescribedDate": "2025-11-19",
+      "dispensedDate": "2025-11-14",
+      "totalAmount": 2280.01
+    },
+    {
+      "id": "RX1645",
+      "patientName": "Pooja Patel",
+      "patientId": "p1077",
+      "doctorName": "Dr. Nisha Sharma",
+      "medications": [
+        {
+          "medicationId": "MED1621",
+          "medicationName": "Metformin",
+          "dosage": "2 capsule",
+          "frequency": "Once daily",
+          "duration": "8 days",
+          "quantity": 18
+        }
+      ],
+      "status": "Dispensed",
+      "prescribedDate": "2025-10-25",
+      "dispensedDate": "2025-11-18",
+      "totalAmount": 223.63
+    },
+    {
+      "id": "RX1646",
+      "patientName": "Rohit Kaur",
+      "patientId": "p1107",
+      "doctorName": "Dr. Rahul Krishnan",
+      "medications": [
+        {
+          "medicationId": "MED1568",
+          "medicationName": "Metformin",
+          "dosage": "2 capsule",
+          "frequency": "Once daily",
+          "duration": "12 days",
+          "quantity": 8
+        },
+        {
+          "medicationId": "MED1603",
+          "medicationName": "Pantoprazole",
+          "dosage": "2 capsule",
+          "frequency": "Thrice daily",
+          "duration": "5 days",
+          "quantity": 4
+        },
+        {
+          "medicationId": "MED1558",
+          "medicationName": "Azithromycin",
+          "dosage": "2 capsule",
+          "frequency": "Twice daily",
+          "duration": "6 days",
+          "quantity": 11
+        }
+      ],
+      "status": "Partially Dispensed",
+      "prescribedDate": "2025-11-01",
+      "dispensedDate": "2025-11-22",
+      "totalAmount": 808.29
+    },
+    {
+      "id": "RX1647",
+      "patientName": "Aarav Bose",
+      "patientId": "p1083",
+      "doctorName": "Dr. Rohit Menon",
+      "medications": [
+        {
+          "medicationId": "MED1570",
+          "medicationName": "Cetirizine",
+          "dosage": "2 capsule",
+          "frequency": "Twice daily",
+          "duration": "6 days",
+          "quantity": 12
+        },
+        {
+          "medicationId": "MED1574",
+          "medicationName": "Pantoprazole",
+          "dosage": "2 capsule",
+          "frequency": "Twice daily",
+          "duration": "14 days",
+          "quantity": 11
+        },
+        {
+          "medicationId": "MED1567",
+          "medicationName": "Cetirizine",
+          "dosage": "1 capsule",
+          "frequency": "Twice daily",
+          "duration": "4 days",
+          "quantity": 9
+        },
+        {
+          "medicationId": "MED1610",
+          "medicationName": "Pantoprazole",
+          "dosage": "2 tablet",
+          "frequency": "Thrice daily",
+          "duration": "8 days",
+          "quantity": 7
+        }
+      ],
+      "status": "Partially Dispensed",
+      "prescribedDate": "2025-10-27",
+      "totalAmount": 766.6
+    },
+    {
+      "id": "RX1648",
+      "patientName": "Karan Desai",
+      "patientId": "p1072",
+      "doctorName": "Dr. Nisha Sharma",
+      "medications": [
+        {
+          "medicationId": "MED1584",
+          "medicationName": "Cetirizine",
+          "dosage": "2 capsule",
+          "frequency": "Twice daily",
+          "duration": "5 days",
+          "quantity": 14
+        }
+      ],
+      "status": "Cancelled",
+      "prescribedDate": "2025-10-27",
+      "dispensedDate": "2025-11-18",
+      "totalAmount": 720.15
+    },
+    {
+      "id": "RX1649",
+      "patientName": "Samar Reddy",
+      "patientId": "p1139",
+      "doctorName": "Dr. Aadhya Menon",
+      "medications": [
+        {
+          "medicationId": "MED1584",
+          "medicationName": "Cetirizine",
+          "dosage": "2 tablet",
+          "frequency": "Thrice daily",
+          "duration": "10 days",
+          "quantity": 12
+        },
+        {
+          "medicationId": "MED1558",
+          "medicationName": "Azithromycin",
+          "dosage": "1 tablet",
+          "frequency": "Once daily",
+          "duration": "10 days",
+          "quantity": 3
+        },
+        {
+          "medicationId": "MED1622",
+          "medicationName": "Azithromycin",
+          "dosage": "2 tablet",
+          "frequency": "Thrice daily",
+          "duration": "7 days",
+          "quantity": 6
+        },
+        {
+          "medicationId": "MED1565",
+          "medicationName": "Cetirizine",
+          "dosage": "2 tablet",
+          "frequency": "Once daily",
+          "duration": "5 days",
+          "quantity": 18
+        }
+      ],
+      "status": "Partially Dispensed",
+      "prescribedDate": "2025-10-25",
+      "totalAmount": 935.72
+    },
+    {
+      "id": "RX1650",
+      "patientName": "Sanya Kaur",
+      "patientId": "p1131",
+      "doctorName": "Dr. Isha Singh",
+      "medications": [
+        {
+          "medicationId": "MED1616",
+          "medicationName": "Pantoprazole",
+          "dosage": "1 capsule",
+          "frequency": "Thrice daily",
+          "duration": "7 days",
+          "quantity": 10
+        }
+      ],
+      "status": "Cancelled",
+      "prescribedDate": "2025-10-31",
+      "dispensedDate": "2025-11-22",
+      "totalAmount": 236.48
+    },
+    {
+      "id": "RX1651",
+      "patientName": "Sneha Reddy",
+      "patientId": "p1083",
+      "doctorName": "Dr. Ananya Gupta",
+      "medications": [
+        {
+          "medicationId": "MED1573",
+          "medicationName": "Metformin",
+          "dosage": "1 tablet",
+          "frequency": "Thrice daily",
+          "duration": "14 days",
+          "quantity": 19
+        }
+      ],
+      "status": "Cancelled",
+      "prescribedDate": "2025-11-16",
+      "dispensedDate": "2025-11-18",
+      "totalAmount": 436.54
+    },
+    {
+      "id": "RX1652",
+      "patientName": "Nisha Verma",
+      "patientId": "p1040",
+      "doctorName": "Dr. Karan Krishnan",
+      "medications": [
+        {
+          "medicationId": "MED1616",
+          "medicationName": "Pantoprazole",
+          "dosage": "2 tablet",
+          "frequency": "Thrice daily",
+          "duration": "10 days",
+          "quantity": 17
+        }
+      ],
+      "status": "Cancelled",
+      "prescribedDate": "2025-11-17",
+      "totalAmount": 383.74
+    },
+    {
+      "id": "RX1653",
+      "patientName": "Ananya Joshi",
+      "patientId": "p1082",
+      "doctorName": "Dr. Isha Singh",
+      "medications": [
+        {
+          "medicationId": "MED1581",
+          "medicationName": "Paracetamol",
+          "dosage": "1 capsule",
+          "frequency": "Once daily",
+          "duration": "11 days",
+          "quantity": 3
+        },
+        {
+          "medicationId": "MED1571",
+          "medicationName": "Amoxicillin",
+          "dosage": "1 capsule",
+          "frequency": "Thrice daily",
+          "duration": "3 days",
+          "quantity": 20
+        }
+      ],
+      "status": "Pending",
+      "prescribedDate": "2025-10-26",
+      "dispensedDate": "2025-11-23",
+      "totalAmount": 719.94
+    },
+    {
+      "id": "RX1654",
+      "patientName": "Karan Desai",
+      "patientId": "p1116",
+      "doctorName": "Dr. Aadhya Verma",
+      "medications": [
+        {
+          "medicationId": "MED1604",
+          "medicationName": "Amoxicillin",
+          "dosage": "2 tablet",
+          "frequency": "Once daily",
+          "duration": "10 days",
+          "quantity": 11
+        },
+        {
+          "medicationId": "MED1621",
+          "medicationName": "Metformin",
+          "dosage": "1 tablet",
+          "frequency": "Thrice daily",
+          "duration": "8 days",
+          "quantity": 20
+        },
+        {
+          "medicationId": "MED1620",
+          "medicationName": "Pantoprazole",
+          "dosage": "1 capsule",
+          "frequency": "Thrice daily",
+          "duration": "6 days",
+          "quantity": 5
+        },
+        {
+          "medicationId": "MED1615",
+          "medicationName": "Paracetamol",
+          "dosage": "1 tablet",
+          "frequency": "Once daily",
+          "duration": "12 days",
+          "quantity": 3
+        }
+      ],
+      "status": "Cancelled",
+      "prescribedDate": "2025-11-02",
+      "dispensedDate": "2025-11-15",
+      "totalAmount": 1080.04
+    },
+    {
+      "id": "RX1655",
+      "patientName": "Dev Krishnan",
+      "patientId": "p1113",
+      "doctorName": "Dr. Karan Krishnan",
+      "medications": [
+        {
+          "medicationId": "MED1611",
+          "medicationName": "Cetirizine",
+          "dosage": "1 capsule",
+          "frequency": "Twice daily",
+          "duration": "5 days",
+          "quantity": 6
+        },
+        {
+          "medicationId": "MED1588",
+          "medicationName": "Metformin",
+          "dosage": "1 tablet",
+          "frequency": "Once daily",
+          "duration": "9 days",
+          "quantity": 20
+        },
+        {
+          "medicationId": "MED1593",
+          "medicationName": "Cetirizine",
+          "dosage": "2 capsule",
+          "frequency": "Thrice daily",
+          "duration": "10 days",
+          "quantity": 1
+        }
+      ],
+      "status": "Partially Dispensed",
+      "prescribedDate": "2025-11-07",
+      "dispensedDate": "2025-11-18",
+      "totalAmount": 773.69
+    },
+    {
+      "id": "RX1656",
+      "patientName": "Neha Mehta",
+      "patientId": "p1126",
+      "doctorName": "Dr. Manish Iyer",
+      "medications": [
+        {
+          "medicationId": "MED1581",
+          "medicationName": "Paracetamol",
+          "dosage": "1 capsule",
+          "frequency": "Twice daily",
+          "duration": "14 days",
+          "quantity": 12
+        },
+        {
+          "medicationId": "MED1601",
+          "medicationName": "Paracetamol",
+          "dosage": "1 capsule",
+          "frequency": "Thrice daily",
+          "duration": "3 days",
+          "quantity": 3
+        },
+        {
+          "medicationId": "MED1548",
+          "medicationName": "Cetirizine",
+          "dosage": "2 tablet",
+          "frequency": "Thrice daily",
+          "duration": "13 days",
+          "quantity": 20
+        }
+      ],
+      "status": "Dispensed",
+      "prescribedDate": "2025-10-29",
+      "totalAmount": 701.12
+    },
+    {
+      "id": "RX1657",
+      "patientName": "Rohit Ghosh",
+      "patientId": "p1075",
+      "doctorName": "Dr. Isha Sharma",
+      "medications": [
+        {
+          "medicationId": "MED1604",
+          "medicationName": "Amoxicillin",
+          "dosage": "2 tablet",
+          "frequency": "Once daily",
+          "duration": "6 days",
+          "quantity": 10
+        },
+        {
+          "medicationId": "MED1591",
+          "medicationName": "Azithromycin",
+          "dosage": "2 capsule",
+          "frequency": "Twice daily",
+          "duration": "14 days",
+          "quantity": 13
+        },
+        {
+          "medicationId": "MED1596",
+          "medicationName": "Pantoprazole",
+          "dosage": "2 capsule",
+          "frequency": "Thrice daily",
+          "duration": "4 days",
+          "quantity": 7
+        }
+      ],
+      "status": "Cancelled",
+      "prescribedDate": "2025-11-21",
+      "dispensedDate": "2025-11-15",
+      "totalAmount": 370.3
+    },
+    {
+      "id": "RX1658",
+      "patientName": "Samar Reddy",
+      "patientId": "p1043",
+      "doctorName": "Dr. Aadhya Menon",
+      "medications": [
+        {
+          "medicationId": "MED1624",
+          "medicationName": "Azithromycin",
+          "dosage": "2 tablet",
+          "frequency": "Twice daily",
+          "duration": "9 days",
+          "quantity": 9
+        },
+        {
+          "medicationId": "MED1577",
+          "medicationName": "Paracetamol",
+          "dosage": "2 capsule",
+          "frequency": "Thrice daily",
+          "duration": "4 days",
+          "quantity": 6
+        },
+        {
+          "medicationId": "MED1574",
+          "medicationName": "Pantoprazole",
+          "dosage": "1 tablet",
+          "frequency": "Once daily",
+          "duration": "13 days",
+          "quantity": 18
+        },
+        {
+          "medicationId": "MED1555",
+          "medicationName": "Amoxicillin",
+          "dosage": "1 capsule",
+          "frequency": "Once daily",
+          "duration": "7 days",
+          "quantity": 14
+        }
+      ],
+      "status": "Partially Dispensed",
+      "prescribedDate": "2025-10-31",
+      "dispensedDate": "2025-11-20",
+      "totalAmount": 966.82
+    },
+    {
+      "id": "RX1659",
+      "patientName": "Priya Chopra",
+      "patientId": "p1046",
+      "doctorName": "Dr. Rohan Mehta",
+      "medications": [
+        {
+          "medicationId": "MED1617",
+          "medicationName": "Amoxicillin",
+          "dosage": "1 capsule",
+          "frequency": "Once daily",
+          "duration": "5 days",
+          "quantity": 8
+        },
+        {
+          "medicationId": "MED1591",
+          "medicationName": "Azithromycin",
+          "dosage": "2 tablet",
+          "frequency": "Twice daily",
+          "duration": "5 days",
+          "quantity": 6
+        },
+        {
+          "medicationId": "MED1546",
+          "medicationName": "Azithromycin",
+          "dosage": "2 tablet",
+          "frequency": "Thrice daily",
+          "duration": "10 days",
+          "quantity": 14
+        }
+      ],
+      "status": "Dispensed",
+      "prescribedDate": "2025-10-31",
+      "totalAmount": 764.16
+    },
+    {
+      "id": "RX1660",
+      "patientName": "Manish Ghosh",
+      "patientId": "p1117",
+      "doctorName": "Dr. Ananya Gupta",
+      "medications": [
+        {
+          "medicationId": "MED1614",
+          "medicationName": "Paracetamol",
+          "dosage": "1 capsule",
+          "frequency": "Thrice daily",
+          "duration": "3 days",
+          "quantity": 16
+        }
+      ],
+      "status": "Cancelled",
+      "prescribedDate": "2025-11-10",
+      "totalAmount": 846.84
+    },
+    {
+      "id": "RX1661",
+      "patientName": "Rohit Reddy",
+      "patientId": "p1041",
+      "doctorName": "Dr. Rohit Menon",
+      "medications": [
+        {
+          "medicationId": "MED1581",
+          "medicationName": "Paracetamol",
+          "dosage": "2 capsule",
+          "frequency": "Thrice daily",
+          "duration": "4 days",
+          "quantity": 18
+        },
+        {
+          "medicationId": "MED1615",
+          "medicationName": "Paracetamol",
+          "dosage": "2 tablet",
+          "frequency": "Thrice daily",
+          "duration": "8 days",
+          "quantity": 2
+        },
+        {
+          "medicationId": "MED1602",
+          "medicationName": "Pantoprazole",
+          "dosage": "2 capsule",
+          "frequency": "Twice daily",
+          "duration": "12 days",
+          "quantity": 11
+        },
+        {
+          "medicationId": "MED1606",
+          "medicationName": "Pantoprazole",
+          "dosage": "2 capsule",
+          "frequency": "Twice daily",
+          "duration": "9 days",
+          "quantity": 14
+        }
+      ],
+      "status": "Cancelled",
+      "prescribedDate": "2025-11-12",
+      "dispensedDate": "2025-11-21",
+      "totalAmount": 1375.77
+    },
+    {
+      "id": "RX1662",
+      "patientName": "Aadhya Kapoor",
+      "patientId": "p1035",
+      "doctorName": "Dr. Manish Iyer",
+      "medications": [
+        {
+          "medicationId": "MED1568",
+          "medicationName": "Metformin",
+          "dosage": "2 tablet",
+          "frequency": "Twice daily",
+          "duration": "4 days",
+          "quantity": 13
+        }
+      ],
+      "status": "Partially Dispensed",
+      "prescribedDate": "2025-11-10",
+      "dispensedDate": "2025-11-23",
+      "totalAmount": 457.3
+    },
+    {
+      "id": "RX1663",
+      "patientName": "Rohit Ghosh",
+      "patientId": "p1060",
+      "doctorName": "Dr. Ankit Banerjee",
+      "medications": [
+        {
+          "medicationId": "MED1573",
+          "medicationName": "Metformin",
+          "dosage": "2 capsule",
+          "frequency": "Thrice daily",
+          "duration": "10 days",
+          "quantity": 13
+        }
+      ],
+      "status": "Dispensed",
+      "prescribedDate": "2025-10-30",
+      "totalAmount": 67.4
+    },
+    {
+      "id": "RX1664",
+      "patientName": "Aadhya Kapoor",
+      "patientId": "p1051",
+      "doctorName": "Dr. Isha Sharma",
+      "medications": [
+        {
+          "medicationId": "MED1589",
+          "medicationName": "Azithromycin",
+          "dosage": "2 tablet",
+          "frequency": "Once daily",
+          "duration": "11 days",
+          "quantity": 10
+        },
+        {
+          "medicationId": "MED1598",
+          "medicationName": "Metformin",
+          "dosage": "2 tablet",
+          "frequency": "Once daily",
+          "duration": "10 days",
+          "quantity": 4
+        },
+        {
+          "medicationId": "MED1594",
+          "medicationName": "Paracetamol",
+          "dosage": "1 tablet",
+          "frequency": "Once daily",
+          "duration": "12 days",
+          "quantity": 16
+        }
+      ],
+      "status": "Pending",
+      "prescribedDate": "2025-11-23",
+      "dispensedDate": "2025-11-13",
+      "totalAmount": 589.35
+    },
+    {
+      "id": "RX1665",
+      "patientName": "Amit Patel",
+      "patientId": "p1142",
+      "doctorName": "Dr. Aadhya Verma",
+      "medications": [
+        {
+          "medicationId": "MED1599",
+          "medicationName": "Cetirizine",
+          "dosage": "2 tablet",
+          "frequency": "Twice daily",
+          "duration": "13 days",
+          "quantity": 1
+        },
+        {
+          "medicationId": "MED1581",
+          "medicationName": "Paracetamol",
+          "dosage": "1 capsule",
+          "frequency": "Twice daily",
+          "duration": "6 days",
+          "quantity": 12
+        },
+        {
+          "medicationId": "MED1594",
+          "medicationName": "Paracetamol",
+          "dosage": "1 tablet",
+          "frequency": "Once daily",
+          "duration": "5 days",
+          "quantity": 8
+        }
+      ],
+      "status": "Partially Dispensed",
+      "prescribedDate": "2025-11-16",
+      "dispensedDate": "2025-11-20",
+      "totalAmount": 371.35
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+[
+  {
+    "id": "u1000",
+    "email": "admin@citygeneralhospital.in",
+    "role": "hospital_admin",
+    "firstName": "Admin",
+    "lastName": "User",
+    "phone": "+91-6516537429",
+    "hospitalId": "h100",
+    "hospitalName": "City General Hospital",
+    "password": "admin123"
+  },
+  {
+    "id": "u1001",
+    "email": "riya.chopra@lotusmultispecialitycoimbatore.in",
+    "role": "city_authority",
+    "firstName": "Riya",
+    "lastName": "Chopra",
+    "phone": "+91-8423554598",
+    "password": "password123"
+  },
+  {
+    "id": "u1002",
+    "email": "ananya.chopra@greenvalleyhospitalpatna.in",
+    "role": "doctor",
+    "firstName": "Ananya",
+    "lastName": "Chopra",
+    "phone": "+91-8655307577",
+    "hospitalId": "h105",
+    "hospitalName": "Green Valley Hospital Patna",
+    "password": "password123"
+  },
+  {
+    "id": "u1003",
+    "email": "isha.krishnan@nationalhealthinstitutejaipur.in",
+    "role": "patient",
+    "firstName": "Isha",
+    "lastName": "Krishnan",
+    "phone": "+91-9868494481",
+    "password": "password123"
+  },
+  {
+    "id": "u1004",
+    "email": "samar.krishnan@lotusmultispecialitycoimbatore.in",
+    "role": "nurse",
+    "firstName": "Samar",
+    "lastName": "Krishnan",
+    "phone": "+91-6248766443",
+    "hospitalId": "h106",
+    "hospitalName": "Lotus Multispeciality Coimbatore",
+    "password": "password123"
+  },
+  {
+    "id": "u1005",
+    "email": "nisha.gupta@greenvalleyhospitalpatna.in",
+    "role": "patient",
+    "firstName": "Nisha",
+    "lastName": "Gupta",
+    "phone": "+91-9141184891",
+    "password": "password123"
+  },
+  {
+    "id": "u1006",
+    "email": "karan.joshi@greenvalleyhospitalpatna.in",
+    "role": "nurse",
+    "firstName": "Karan",
+    "lastName": "Joshi",
+    "phone": "+91-8960721076",
+    "hospitalId": "h105",
+    "hospitalName": "Green Valley Hospital Patna",
+    "password": "password123"
+  },
+  {
+    "id": "u1007",
+    "email": "ananya.mehta@emergencycarecenterkanpur.in",
+    "role": "hospital_admin",
+    "firstName": "Ananya",
+    "lastName": "Mehta",
+    "phone": "+91-7661100115",
+    "hospitalId": "h103",
+    "hospitalName": "Emergency Care Center Kanpur",
+    "password": "password123"
+  },
+  {
+    "id": "u1008",
+    "email": "kabir.menon@emergencycarecenterkanpur.in",
+    "role": "city_authority",
+    "firstName": "Kabir",
+    "lastName": "Menon",
+    "phone": "+91-7096028182",
+    "password": "password123"
+  },
+  {
+    "id": "u1009",
+    "email": "rohan.banerjee@metromedicalcenterkanpur.in",
+    "role": "hospital_admin",
+    "firstName": "Rohan",
+    "lastName": "Banerjee",
+    "phone": "+91-8528121360",
+    "hospitalId": "h101",
+    "hospitalName": "Metro Medical Center Kanpur",
+    "password": "password123"
+  },
+  {
+    "id": "u1010",
+    "email": "riya.banerjee@nationalhealthinstitutejaipur.in",
+    "role": "nurse",
+    "firstName": "Riya",
+    "lastName": "Banerjee",
+    "phone": "+91-7375463627",
+    "hospitalId": "h104",
+    "hospitalName": "National Health Institute Jaipur",
+    "password": "password123"
+  }
+]
